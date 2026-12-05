@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHzone | Gaming Laptops</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+@layer base {
+            * {
+                @apply box-border;
+            }
+
+            body {
+                @apply m-0 bg-[#080c14] font-sans text-slate-200 antialiased;
+                background-image: radial-gradient(ellipse at 50% -20%, rgba(19, 57, 91, .35), transparent 55%);
+            }
+
+            a {
+                @apply text-inherit no-underline transition-colors;
+            }
+
+            img {
+                @apply block max-w-full;
+            }
+        }
+
+        @layer components {
+            header {
+                @apply border-b border-white/10 bg-[#0b111c]/95;
+            }
+
+            .top-bar {
+                @apply mx-auto flex max-w-[1440px] flex-wrap items-center gap-6 px-6 py-5;
+            }
+
+            .brand {
+                @apply flex shrink-0 items-center gap-2 text-lg font-black tracking-[.16em] text-white;
+            }
+
+            .brand span {
+                @apply text-2xl text-cyan-400;
+            }
+
+            .site-search {
+                @apply relative min-w-[220px] flex-1;
+            }
+
+            .site-search label,
+            .newsletter label {
+                @apply mb-2 block text-[10px] font-bold uppercase tracking-[.18em] text-slate-400;
+            }
+
+            .site-search input,
+            .newsletter input {
+                @apply w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-100 outline-none transition;
+            }
+
+            .site-search input:focus,
+            .newsletter input:focus {
+                @apply border-cyan-400 ring-2 ring-cyan-400/20;
+            }
+
+            .account-tools {
+                @apply flex flex-wrap items-center gap-5 text-xs font-semibold text-slate-300;
+            }
+
+            .account-tools a:hover,
+            .main-navigation a:hover,
+            footer a:hover {
+                @apply text-cyan-300;
+            }
+
+            .account-tools a span {
+                @apply ml-1 rounded-full bg-cyan-400/15 px-2 py-1 text-cyan-300;
+            }
+
+            .main-navigation {
+                @apply mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-7 gap-y-3 px-6 py-3 text-xs font-semibold text-slate-400;
+            }
+
+            .main-navigation a[aria-current="page"] {
+                @apply text-cyan-300;
+            }
+
+            .dispatch-status {
+                @apply ml-auto text-[10px] font-bold tracking-[.14em] text-emerald-400;
+            }
+
+            main {
+                @apply mx-auto max-w-[1440px] px-6;
+            }
+
+            .hero {
+                @apply my-8 grid min-h-[410px] grid-cols-2 items-center gap-10 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#101d2d] via-[#0d1522] to-[#11101e] p-10;
+            }
+
+            .eyebrow,
+            .thermal-comparison > p:first-child {
+                @apply text-[10px] font-bold tracking-[.2em] text-cyan-300;
+            }
+
+            .hero h1 {
+                @apply my-5 max-w-2xl text-4xl font-black leading-[1.08] tracking-tight text-white md:text-5xl;
+            }
+
+            .hero h1 span {
+                @apply text-cyan-300;
+            }
+
+            .hero-description {
+                @apply max-w-xl text-sm leading-7 text-slate-400;
+            }
+
+            .hero-specifications {
+                @apply mt-8 grid grid-cols-3 gap-4 border-t border-white/10 pt-5;
+            }
+
+            .hero-specifications dt {
+                @apply text-lg font-extrabold text-white;
+            }
+
+            .hero-specifications dd {
+                @apply m-0 mt-1 text-[9px] font-semibold leading-4 tracking-wider text-slate-500;
+            }
+
+            .featured-laptop {
+                @apply relative m-0 min-h-[300px] overflow-hidden rounded-xl border border-white/10 bg-[#090e17];
+            }
+
+            .featured-laptop::after {
+                content: "";
+                @apply absolute inset-0 bg-gradient-to-t from-[#080c14] via-transparent to-transparent;
+            }
+
+            .featured-laptop img {
+                @apply h-full min-h-[300px] w-full object-cover opacity-80;
+            }
+
+            .featured-laptop figcaption {
+                @apply absolute bottom-0 left-0 z-10 flex w-full flex-col gap-2 p-6;
+            }
+
+            .featured-laptop figcaption span,
+            .product-brand {
+                @apply text-[9px] font-bold tracking-[.16em] text-cyan-300;
+            }
+
+            .featured-laptop figcaption strong {
+                @apply text-lg font-bold text-white;
+            }
+
+            .featured-laptop figcaption a {
+                @apply mt-1 w-fit text-xs font-bold text-cyan-300;
+            }
+
+            .hardware-registry {
+                @apply py-8;
+            }
+
+            .registry-heading {
+                @apply mb-6 flex items-end justify-between border-b border-white/10 pb-4;
+            }
+
+            .registry-heading h2,
+            .thermal-comparison h2 {
+                @apply m-0 text-xl font-black tracking-wide text-white;
+            }
+
+            .registry-heading p {
+                @apply mb-0 mt-2 text-xs text-slate-500;
+            }
+
+            .registry-heading p span {
+                @apply font-bold text-emerald-400;
+            }
+
+            .product-grid {
+                @apply grid grid-cols-3 gap-5;
+            }
+
+            .product-card {
+                @apply relative overflow-hidden rounded-xl border border-white/10 bg-[#0e1520] p-5 transition duration-200;
+            }
+
+            .product-card:hover {
+                @apply -translate-y-1 border-cyan-400/40 shadow-xl shadow-cyan-950/20;
+            }
+
+            .product-card > .stock-status {
+                @apply absolute left-5 top-5 z-10 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[8px] font-bold tracking-wider text-emerald-300;
+            }
+
+            .product-card > span {
+                @apply absolute right-5 top-5 z-10 text-xl text-slate-400;
+            }
+
+            .product-card img {
+                @apply mb-5 h-44 w-full rounded-lg bg-[#080c14] object-cover;
+            }
+
+            .product-card .product-brand {
+                @apply mb-2;
+            }
+
+            .product-card h3 {
+                @apply mb-1 mt-0 text-lg font-extrabold text-white;
+            }
+
+            .product-card .rating {
+                @apply my-1 text-xs font-bold text-amber-300;
+            }
+
+            .product-specs {
+                @apply my-4 grid grid-cols-2 gap-2 border-y border-white/10 py-4 text-[11px] text-slate-300;
+            }
+
+            .product-specs li {
+                @apply list-none before:mr-1 before:text-cyan-400 before:content-['•'];
+            }
+
+            .product-card .benchmark {
+                @apply rounded-md bg-cyan-400/5 px-3 py-2 text-[9px] font-bold leading-4 text-cyan-200;
+            }
+
+            .product-card > p:not(.stock-status):not(.product-brand):not(.rating):not(.benchmark):not(.price) {
+                @apply my-2 text-[10px] text-slate-500;
+            }
+
+            .product-card .price {
+                @apply mb-0 mt-4 border-t border-white/10 pt-4 text-2xl font-black text-white;
+            }
+
+            .product-card .product-details-link {
+                @apply mt-3 inline-block text-xs font-bold text-cyan-300 hover:text-cyan-200;
+            }
+
+            .thermal-comparison {
+                @apply my-8 rounded-2xl border border-white/10 bg-[#0d1420] p-8;
+            }
+
+            .thermal-comparison > p:nth-of-type(2) {
+                @apply mt-3 text-xs text-slate-500;
+            }
+
+            .comparison-grid {
+                @apply mt-6 grid grid-cols-3 gap-4;
+            }
+
+            .comparison-grid article {
+                @apply rounded-lg border border-white/10 bg-white/[.025] p-5;
+            }
+
+            .comparison-grid h3 {
+                @apply mt-0 text-xs font-extrabold tracking-wide text-white;
+            }
+
+            .comparison-grid p:first-of-type {
+                @apply text-sm font-bold text-cyan-300;
+            }
+
+            .comparison-grid p:last-of-type {
+                @apply mb-0 text-xs leading-6 text-slate-400;
+            }
+
+            footer {
+                @apply mt-12 grid grid-cols-4 gap-10 border-t border-white/10 bg-[#0b111b] px-8 py-12;
+            }
+
+            .footer-about {
+                @apply max-w-sm;
+            }
+
+            .footer-about > p {
+                @apply my-5 text-xs leading-6 text-slate-400;
+            }
+
+            .footer-navigation h2 {
+                @apply mt-1 text-[10px] font-extrabold tracking-[.16em] text-white;
+            }
+
+            .footer-navigation ul,
+            .footer-bottom ul {
+                @apply m-0 list-none p-0;
+            }
+
+            .footer-navigation li {
+                @apply my-3 text-xs text-slate-400;
+            }
+
+            .footer-bottom {
+                @apply col-span-4 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 text-[10px] text-slate-500;
+            }
+
+            .footer-bottom p {
+                @apply m-0;
+            }
+
+            .footer-bottom ul {
+                @apply flex flex-wrap gap-4 font-bold tracking-wider;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                @apply grid-cols-1 p-7;
+            }
+
+            .featured-laptop {
+                @apply min-h-[260px];
+            }
+
+            .product-grid {
+                @apply grid-cols-2;
+            }
+
+            footer {
+                @apply grid-cols-2;
+            }
+
+            .footer-bottom {
+                @apply col-span-2;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .top-bar,
+            .main-navigation {
+                @apply px-4;
+            }
+
+            .account-tools {
+                @apply gap-3;
+            }
+
+            .dispatch-status {
+                @apply ml-0;
+            }
+
+            main {
+                @apply px-4;
+            }
+
+            .hero {
+                @apply my-5 gap-6 p-5;
+            }
+
+            .hero h1 {
+                @apply text-3xl;
+            }
+
+            .hero-specifications {
+                @apply gap-2;
+            }
+
+            .hero-specifications dt {
+                @apply text-sm;
+            }
+
+            .hero-specifications dd {
+                @apply text-[8px];
+            }
+
+            .product-grid,
+            .comparison-grid {
+                @apply grid-cols-1;
+            }
+
+            .thermal-comparison {
+                @apply p-5;
+            }
+
+            footer {
+                @apply grid-cols-2 gap-7 px-5;
+            }
+
+            .footer-about,
+            .footer-bottom {
+                @apply col-span-2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <a class="brand" href="#" aria-label="TECHzone home">
+                <span aria-hidden="true">▣</span>
+                <strong>TECHzone</strong>
+            </a>
+
+            <form class="site-search" action="#" method="get" role="search">
+                <label for="site-search">Search products</label>
+                <input
+                    id="site-search"
+                    name="q"
+                    type="search"
+                    placeholder="Search ultra-gear, RTX GPUs, mechanical switches, OLED rigs..."
+                >
+            </form>
+
+            <div class="account-tools">
+                <span>USD / USD</span>
+                <a href="#" aria-label="Wishlist">Wishlist <span>0</span></a>
+                <a href="#" aria-label="Shopping cart">Cart <span>0</span></a>
+                <a href="#" aria-label="Sign in">Account</a>
+            </div>
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a href="#">Home</a>
+            <a href="#" aria-current="page">Laptops</a>
+            <a href="#">Desktops</a>
+            <a href="#">Monitors</a>
+            <a href="#">Keyboards</a>
+            <a href="#">Audio</a>
+            <a href="#">Consoles</a>
+            <a href="#">Offers</a>
+            <a href="#">Brands</a>
+            <a href="#">About Us</a>
+            <p class="dispatch-status">LIVE DISPATCH: ONLINE</p>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">NEXT-GEN SPEC DECK &bull; Q2 2025</p>
+                <h1 id="hero-title">
+                    240HZ OLED <span>THIN &amp; LIGHT</span> APEX RIGS
+                </h1>
+                <p class="hero-description">
+                    Uncompromised sub-20mm unibody chassis harboring full-TGP silicon,
+                    liquid metal vapor chambers, and sub-0.2ms pixel response displays
+                    tuned for competitive latency parity.
+                </p>
+
+                <dl class="hero-specifications">
+                    <div>
+                        <dt>0.2ms</dt>
+                        <dd>RESPONSE RATE</dd>
+                    </div>
+                    <div>
+                        <dt>100% DCI-P3</dt>
+                        <dd>GAMUT DELTA-E &lt; 1</dd>
+                    </div>
+                    <div>
+                        <dt>175W TGP</dt>
+                        <dd>MAX SUSTAINED DISSIPATION</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <figure class="featured-laptop">
+                <img
+                    src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Gaming laptop on a desk"
+                >
+                <figcaption>
+                    <span>FLAGSHIP TELEMETRY</span>
+                    <strong>Zephyrus G16 &bull; RTX 4090 Edition</strong>
+                    <a href="asus-zephyrus-g16-oled.html">Inspect Deck</a>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="hardware-registry" aria-labelledby="registry-title">
+            <div class="registry-heading">
+                <div>
+                    <h2 id="registry-title">TACTICAL HARDWARE REGISTRY</h2>
+                    <p><span>6</span> Units Online</p>
+                </div>
+            </div>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <p class="stock-status">VERIFIED STOCK</p>
+                        <span aria-label="ASUS ROG Strix Scar 18 wishlist status">♡</span>
+                        <a href="rog-strix-scar-18.html" aria-label="View ROG Strix Scar 18 details">
+                            <img
+                                src="https://images.unsplash.com/photo-1593642634367-d91a135587b5?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="ASUS ROG gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">ASUS REPUBLIC OF GAMERS</p>
+                        <h3><a href="rog-strix-scar-18.html">ROG STRIX SCAR 18</a></h3>
+                        <p class="rating">★ 4.9</p>
+                        <ul class="product-specs">
+                            <li>RTX 4090 (175W)</li>
+                            <li>i9-14900HX</li>
+                            <li>240Hz Nebula HDR</li>
+                            <li>64GB DDR5</li>
+                        </ul>
+                        <p class="benchmark">CYBERPUNK 2077 (PATH TRACING) 114 FPS</p>
+                        <p>Cooling: Conductonaut</p>
+                        <p>Chassis mass: 3.10 kg</p>
+                        <p>Cell capacity: 90 Wh (8.4h)</p>
+                        <p class="price">$3,699</p>
+                        <a class="product-details-link" href="rog-strix-scar-18.html">View full specifications →</a>
+                    </article>
+
+                    <article class="product-card">
+                        <p class="stock-status">DUAL-MODE PANEL</p>
+                        <span aria-label="Razer Blade 16 wishlist status">♡</span>
+                        <a href="razer-blade-16.html" aria-label="View Razer Blade 16 details">
+                            <img
+                                src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="Razer Blade gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">RAZER BLADE ENGINEERING</p>
+                        <h3><a href="razer-blade-16.html">RAZER BLADE 16</a></h3>
+                        <p class="rating">★ 4.8</p>
+                        <ul class="product-specs">
+                            <li>RTX 4080 (175W)</li>
+                            <li>i9-14900HX</li>
+                            <li>FHD 240Hz / 4K 120Hz</li>
+                            <li>32GB DDR5</li>
+                        </ul>
+                        <p class="benchmark">CYBERPUNK 2077 (ULTRA) 98 FPS</p>
+                        <p>Cooling: Patented vapor chamber</p>
+                        <p>Chassis mass: 2.45 kg</p>
+                        <p>Cell capacity: 95.2 Wh (5.5h)</p>
+                        <p class="price">$3,299</p>
+                        <a class="product-details-link" href="razer-blade-16.html">View full specifications →</a>
+                    </article>
+
+                    <article class="product-card">
+                        <p class="stock-status">AI ENGINE &bull; LA-2</p>
+                        <span aria-label="Lenovo Legion Pro 7i wishlist status">♡</span>
+                        <a href="legion-pro-7i.html" aria-label="View Lenovo Legion Pro 7i details">
+                            <img
+                                src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="Lenovo Legion gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">LENOVO LEGION ELITE</p>
+                        <h3><a href="legion-pro-7i.html">LEGION PRO 7I (GEN 9)</a></h3>
+                        <p class="rating">★ 4.9</p>
+                        <ul class="product-specs">
+                            <li>RTX 4090 (175W)</li>
+                            <li>i9-14900HX</li>
+                            <li>240Hz WQXGA</li>
+                            <li>32GB DDR5</li>
+                        </ul>
+                        <p class="benchmark">CYBERPUNK 2077 (ULTRA) 102 FPS</p>
+                        <p>Cooling: Legion ColdFront</p>
+                        <p>Chassis mass: 2.82 kg</p>
+                        <p>Cell capacity: 99.9 Wh (Super Rapid)</p>
+                        <p class="price">$2,599</p>
+                        <a class="product-details-link" href="legion-pro-7i.html">View full specifications →</a>
+                    </article>
+
+                    <article class="product-card">
+                        <p class="stock-status">270W OVERDRIVE MATRIX</p>
+                        <span aria-label="MSI Titan 18 HX wishlist status">♡</span>
+                        <a href="msi-titan-18-hx.html" aria-label="View MSI Titan 18 HX details">
+                            <img
+                                src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="MSI Titan gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">MSI MEGATREK RIGS</p>
+                        <h3><a href="msi-titan-18-hx.html">TITAN 18 HX A14V</a></h3>
+                        <p class="rating">★ 5.0</p>
+                        <ul class="product-specs">
+                            <li>RTX 4090 (175W)</li>
+                            <li>i9-14900HX</li>
+                            <li>128GB DDR5 Quad</li>
+                            <li>4TB PCIe Gen5</li>
+                        </ul>
+                        <p class="benchmark">CYBERPUNK 2077 (PATH TRACING) 128 FPS</p>
+                        <p>Cooling: Dual 3D vapor chambers</p>
+                        <p>Chassis mass: 3.80 kg</p>
+                        <p>Cell capacity: 99.9 Wh (400W PSU)</p>
+                        <p class="price">$4,299</p>
+                        <a class="product-details-link" href="msi-titan-18-hx.html">View full specifications →</a>
+                    </article>
+
+                    <article class="product-card">
+                        <p class="stock-status">CRYO-TECH QUAD-FAN</p>
+                        <span aria-label="Alienware m18 R2 wishlist status">♡</span>
+                        <a href="alienware-m18-r2.html" aria-label="View Alienware m18 R2 details">
+                            <img
+                                src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="Alienware gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">ALIENWARE CRYO-TECH</p>
+                        <h3><a href="alienware-m18-r2.html">ALIENWARE M18 R2</a></h3>
+                        <p class="rating">★ 4.7</p>
+                        <ul class="product-specs">
+                            <li>RTX 4080 (175W)</li>
+                            <li>i9-14900HX</li>
+                            <li>QHD+ 165Hz 100% DCI-P3</li>
+                            <li>32GB DDR5</li>
+                        </ul>
+                        <p class="benchmark">STARFIELD (MAX ULTRA SETTINGS) 89 FPS</p>
+                        <p>Cooling: Quad-fan</p>
+                        <p>Chassis mass: 3.80 kg</p>
+                        <p>Cell capacity: 97 Wh (ExpressCharge)</p>
+                        <p class="price">$3,199</p>
+                        <a class="product-details-link" href="alienware-m18-r2.html">View full specifications →</a>
+                    </article>
+
+                    <article class="product-card">
+                        <p class="stock-status">SUB-1.85KG ULTRALIGHT</p>
+                        <span aria-label="ASUS Zephyrus G16 OLED wishlist status">♡</span>
+                        <a href="asus-zephyrus-g16-oled.html" aria-label="View ASUS Zephyrus G16 details">
+                            <img
+                                src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                                alt="ASUS Zephyrus gaming laptop"
+                            >
+                        </a>
+                        <p class="product-brand">ROG STEALTH CHASSIS</p>
+                        <h3><a href="asus-zephyrus-g16-oled.html">ZEPHYRUS G16 OLED</a></h3>
+                        <p class="rating">★ 5.0</p>
+                        <ul class="product-specs">
+                            <li>RTX 4070 (115W)</li>
+                            <li>Intel Core Ultra 9</li>
+                            <li>240Hz 2.5K OLED</li>
+                            <li>32GB LPDDR5X</li>
+                        </ul>
+                        <p class="benchmark">FORZA HORIZON 5 (2.5K ULTRA) 110 FPS</p>
+                        <p>Cooling: 2nd Gen Arc Flow</p>
+                        <p>Chassis mass: 1.85 kg</p>
+                        <p>Cell capacity: 90 Wh (8.5h Productivity)</p>
+                        <p class="price">$2,499</p>
+                        <a class="product-details-link" href="asus-zephyrus-g16-oled.html">View full specifications →</a>
+                    </article>
+                </div>
+        </section>
+
+        <section class="thermal-comparison" aria-labelledby="comparison-title">
+            <p>THERMAL TELEMETRY &amp; SILICON ARCHITECTURE</p>
+            <h2 id="comparison-title">CHASSIS THERMAL HEADROOM COMPARISON</h2>
+            <p>Blue: Total System TGP &nbsp; Cyan: Sustained Clock Stability</p>
+
+            <div class="comparison-grid">
+                <article>
+                    <h3>TITAN 18 HX</h3>
+                    <p>270W COMBINED</p>
+                    <p>Vapor chamber design with 4 exhaust ports and 4 heatpipes. Sustained boost under 76°C core temperature.</p>
+                </article>
+                <article>
+                    <h3>SCAR 18 &bull; LEGION 7I</h3>
+                    <p>240W COMBINED</p>
+                    <p>Tri-fan liquid metal setup. Peak sustained acoustic envelope capped at 48 dBA in Turbo / Overdrive modes.</p>
+                </article>
+                <article>
+                    <h3>ZEPHYRUS G16 OLED</h3>
+                    <p>145W COMBINED</p>
+                    <p>0dB ambient cooling under light telemetry loads. Dynamic whisper mode at 42 dBA under 100% graphics stress.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-about">
+            <a class="brand" href="#" aria-label="TECHzone home">
+                <span aria-hidden="true">▣</span>
+                <strong>TECHzone</strong>
+            </a>
+            <p>
+                Engineering the pinnacle of competitive esports hardware,
+                extreme overclocking systems, and immersive audiovisual gear
+                for enthusiasts globally.
+            </p>
+
+            <form class="newsletter" action="#" method="post">
+                <label for="newsletter-email">TECHzone TELEMETRY DISPATCH</label>
+                <input
+                    id="newsletter-email"
+                    name="email"
+                    type="email"
+                    placeholder="Enter operative callsign or email..."
+                >
+            </form>
+        </div>
+
+        <nav class="footer-navigation" aria-label="Products">
+            <h2>PRODUCTS</h2>
+            <ul>
+                <li><a href="#">Pro Laptops</a></li>
+                <li><a href="#">Liquid Rigs</a></li>
+                <li><a href="#">OLED Displays</a></li>
+                <li><a href="#">Hall-Effect Switches</a></li>
+                <li><a href="#">Spatial Headsets</a></li>
+                <li><a href="#">Custom Mod Consoles</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-navigation" aria-label="Support and RMA">
+            <h2>SUPPORT &amp; RMA</h2>
+            <ul>
+                <li><a href="#">Customer Support</a></li>
+                <li><a href="#">OEM Warranty Claim</a></li>
+                <li><a href="#">Order Telemetry</a></li>
+                <li><a href="#">Firmware &amp; Drivers</a></li>
+                <li><a href="#">Replacement Policy</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-navigation" aria-label="Community">
+            <h2>COMMUNITY</h2>
+            <ul>
+                <li><a href="#">TECHzone Esports Circuit</a></li>
+                <li><a href="#">Overclock Hall of Fame</a></li>
+                <li><a href="#">LAN Tournaments</a></li>
+                <li><a href="#">Creator Program</a></li>
+                <li><a href="#">Hardware Affiliates</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer-bottom">
+            <p>256-Bit Hardware Encrypted Checkout &bull; &copy; 2025 TECHzone Gaming Technologies Inc. All rights reserved.</p>
+            <ul aria-label="Accepted payment methods">
+                <li>VISA</li>
+                <li>MASTERCARD</li>
+                <li>APPLE PAY</li>
+                <li>CRYPTO CREDIT</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
+
