@@ -23,11 +23,13 @@ export default function Navbar() {
           <NavLink to="/category/laptops">Laptops</NavLink>
           <NavLink to="/category/desktops">Desktops</NavLink>
           <NavLink to="/category/monitors">Monitors</NavLink>
-          <NavLink to="/category/keyboards">Keyboards</NavLink>
+          <NavLink to="/category/keyboards-mics">Keyboards & Mics</NavLink>
           <NavLink to="/category/audio">Audio</NavLink>
+          <NavLink to="/category/gaming-chairs">Gaming Chairs</NavLink>
+          <NavLink to="/category/gaming-accessories">Gaming Accessories</NavLink>
           <NavLink to="/category/consoles">Consoles</NavLink>
           <NavLink to="/category/offers">Offers</NavLink>
-          <NavLink to="/category/brands">Brands</NavLink>
+          <NavLink to="/brands">Brands</NavLink>
           <NavLink to="/about">About Us</NavLink>
         </div>
         <span className="dispatch"><i /> LIVE DISPATCH: ONLINE</span>

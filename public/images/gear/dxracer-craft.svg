@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="DXRACER CRAFT">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16263a"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#97aec7" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<circle cx="400" cy="262" r="150" fill="#25d6a0" fill-opacity=".08"/>
+<g transform="translate(290 152) scale(1.1)" fill="none" stroke="#25d6a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 28h60a12 12 0 0 1 12 12v72H58V40a12 12 0 0 1 12-12z"/><path d="M52 122h96a10 10 0 0 1 10 10v8H42v-8a10 10 0 0 1 10-10z"/><path d="M44 100v22M156 100v22M36 98h16M148 98h16"/><path d="M100 140v24M62 172h76M62 172l-8 8M138 172l8 8M100 172v8"/><circle cx="50" cy="184" r="4"/><circle cx="100" cy="184" r="4"/><circle cx="150" cy="184" r="4"/></g>
+<text x="400" y="424" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="3" fill="#8493a7">DXRACER</text>
+<text x="400" y="462" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="900" fill="#f4f7fb">CRAFT</text>
+</svg>
