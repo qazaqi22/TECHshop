@@ -1,0 +1,4 @@
+import "../styles/Cart.css";
+export default function About() {
+  return <main className="container standard-page narrow-page"><p className="eyebrow">WHO WE ARE</p><h1>ABOUT TECHZONE</h1><p className="lead">Performance hardware. Clear specifications. Confident choices.</p><p className="muted">TECHZone is a concept store for gaming laptops and performance technology. Our catalogue helps visitors compare core specifications, explore products and build a shortlist before making a purchase.</p><div className="about-stats"><div><strong>6+</strong><span>Featured systems</span></div><div><strong>3</strong><span>Performance categories</span></div><div><strong>24/7</strong><span>Online catalogue</span></div></div></main>;
+}

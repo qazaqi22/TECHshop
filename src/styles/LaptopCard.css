@@ -1,0 +1,25 @@
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.product-card{background:#0e1723;border:1px solid var(--line);border-radius:13px;padding:17px;transition:.2s;min-width:0}
+.product-card:hover{border-color:rgba(99,230,245,.45);transform:translateY(-2px)}
+.product-image-wrap{height:180px;position:relative;overflow:hidden;border-radius:8px;background:#182331}
+.product-image-wrap img{width:100%;height:100%;object-fit:cover}
+.product-badge{position:absolute;top:10px;left:10px;background:rgba(5,36,32,.9);color:var(--green);font-size:8px;font-weight:800;padding:5px 8px;border-radius:20px;letter-spacing:.6px}
+.heart-button{position:absolute;right:10px;top:8px;border:0;background:rgba(5,10,18,.55);color:#dce5ef;font-size:22px;border-radius:50%;width:32px;height:32px}
+.heart-button.active{color:#ff6b91}.product-info{padding-top:15px}
+.product-info .eyebrow{font-size:9px;margin:0 0 9px}
+.product-name{display:block;font-size:16px;font-weight:900;margin-bottom:7px}
+.rating{color:#ffd45a;font-size:12px;font-weight:800}
+.spec-mini{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:15px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:10px;color:#aebaca}
+.spec-mini span{overflow-wrap:anywhere}
+.benchmark{background:#10232d;color:#9feaf1;padding:10px;border-radius:6px;font-size:9px;font-weight:800;margin-bottom:11px}
+.product-info p{margin:5px 0}
+.product-bottom{border-top:1px solid var(--line);margin-top:13px;padding-top:15px;display:flex;flex-direction:column;gap:8px}
+.product-bottom strong{font-size:23px}.product-bottom a{color:var(--cyan);font-size:11px;font-weight:800}
+.add-button{width:100%;margin-top:12px}
+@media(max-width:1000px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.product-grid{grid-template-columns:1fr}.product-image-wrap{height:210px}}
+.sale-tag{position:absolute;left:10px;bottom:10px;background:#ff6b91;color:#2a0a14;font-size:10px;font-weight:900;padding:5px 9px;border-radius:20px;letter-spacing:.4px}
+.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.old-price{color:var(--muted);font-size:13px;font-weight:600}
+.product-bottom .price-row strong{font-size:23px}
+.save-pill{background:#2b1520;color:#ff8aa8;font-size:10px;font-weight:900;padding:4px 8px;border-radius:20px}

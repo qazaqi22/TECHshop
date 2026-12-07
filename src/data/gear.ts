@@ -1,0 +1,103 @@
+import type { Laptop } from "../types/Laptop";
+
+// Gaming chairs, microphones and gaming accessories.
+// Photos: each product points to /images/gear/<file>.svg (a placeholder illustration).
+// To use a real photo, put it in public/images/gear/ and change the `image` path, e.g. "/images/gear/titan-evo.jpg".
+const gear = (
+  id: number, category: string, sub: string, brand: string, name: string, price: number, rating: number,
+  file: string, badge: string, highlights: [string, string][], feature: string, weight: string,
+  description: string, note: string
+): Laptop => ({
+  id, category, sub, brand, name, price, rating,
+  image: `/images/gear/${file}.svg`, badge, highlights,
+  processor: "N/A", graphics: "N/A", ram: "N/A", storage: "N/A", display: "N/A",
+  cooling: feature, weight, description, benchmark: note
+});
+
+export const gearProducts: Laptop[] = [
+  // ---- Gaming chairs ----
+  gear(601, "chairs", "", "SECRETLAB", "TITAN EVO", 549, 4.9, "secretlab-titan-evo", "BEST SELLER",
+    [["Upholstery", "NEO Hybrid Leatherette"], ["Armrests", "4D, magnetic pads"], ["Recline", "Up to 165°"], ["Lumbar", "Built-in adjustable support"]],
+    "Cold-cure foam padding", "N/A",
+    "A premium gaming chair built for long sessions, with adjustable lumbar support and a wide recline range.", "Adjustable lumbar and recline"),
+  gear(602, "chairs", "", "RAZER", "ISKUR V2", 499, 4.7, "razer-iskur-v2", "ERGONOMIC DESIGN",
+    [["Upholstery", "Multi-layered synthetic leather"], ["Armrests", "4D adjustable"], ["Recline", "Wide recline range"], ["Lumbar", "Adaptive lumbar support"]],
+    "Built-in lumbar curve", "N/A",
+    "An ergonomic gaming chair with a built-in lumbar curve and fully adjustable armrests.", "Ergonomic support for long sessions"),
+  gear(603, "chairs", "", "CORSAIR", "T3 RUSH", 349, 4.6, "corsair-t3-rush", "SOFT FABRIC",
+    [["Upholstery", "Breathable soft fabric"], ["Armrests", "4D adjustable"], ["Recline", "Adjustable backrest"], ["Lumbar", "Memory foam pillows"]],
+    "Racing-style design", "N/A",
+    "A comfortable fabric gaming chair with memory foam pillows and a racing-inspired look.", "Breathable fabric, stays cooler"),
+  gear(604, "chairs", "", "NOBLECHAIRS", "HERO", 499, 4.8, "noblechairs-hero", "PREMIUM COMFORT",
+    [["Upholstery", "Premium PU leather"], ["Armrests", "4D adjustable"], ["Recline", "Tilt and recline"], ["Lumbar", "Adjustable lumbar support"]],
+    "Cold foam padding", "N/A",
+    "A sturdy, premium-feeling gaming chair with a supportive seat and plenty of adjustment.", "Firm, supportive seat"),
+  gear(605, "chairs", "", "ANDASEAT", "KAISER 3", 459, 4.6, "andaseat-kaiser-3", "LARGE FRAME",
+    [["Upholstery", "Premium PVC leather"], ["Armrests", "4D adjustable"], ["Recline", "Wide recline range"], ["Lumbar", "Magnetic lumbar pillow"]],
+    "Wide, roomy seat", "N/A",
+    "A roomy gaming chair with a wide seat and magnetic cushions, made for bigger builds.", "Extra-wide seat"),
+  gear(606, "chairs", "", "DXRACER", "CRAFT", 389, 4.5, "dxracer-craft", "RACING STYLE",
+    [["Upholstery", "PU leather"], ["Armrests", "4D adjustable"], ["Recline", "Adjustable backrest"], ["Lumbar", "Lumbar and neck cushions"]],
+    "Racing-style bucket seat", "N/A",
+    "A classic racing-style gaming chair with lumbar and neck cushions included.", "Includes lumbar and neck cushions"),
+
+  // ---- Microphones ----
+  gear(701, "mics", "", "HYPERX", "QUADCAST S", 159, 4.7, "hyperx-quadcast-s", "RGB USB MIC",
+    [["Type", "USB condenser"], ["Patterns", "4 polar patterns"], ["Lighting", "Customizable RGB"], ["Mute", "Tap-to-mute sensor"]],
+    "Built-in shock mount", "N/A",
+    "A plug-and-play USB microphone with RGB lighting, four pickup patterns and tap-to-mute.", "Plug and play over USB"),
+  gear(702, "mics", "", "BLUE", "YETI", 129, 4.7, "blue-yeti", "STREAMER PICK",
+    [["Type", "USB condenser"], ["Patterns", "4 polar patterns"], ["Capsules", "Triple-capsule array"], ["Controls", "Gain, mute and volume"]],
+    "Desktop stand included", "N/A",
+    "A popular USB microphone for streaming, podcasting and calls, with four pickup patterns.", "Plug and play over USB"),
+  gear(703, "mics", "", "SHURE", "MV7+", 279, 4.8, "shure-mv7-plus", "PODCAST GRADE",
+    [["Type", "Dynamic"], ["Connection", "USB-C and XLR"], ["Controls", "Touch panel"], ["Software", "Companion app"]],
+    "Hybrid USB and XLR output", "N/A",
+    "A broadcast-style dynamic microphone that works over USB or XLR, great for voice in busy rooms.", "Reduces room noise"),
+  gear(704, "mics", "", "ELGATO", "WAVE:3", 149, 4.7, "elgato-wave-3", "STREAMING MIC",
+    [["Type", "USB condenser"], ["Pattern", "Cardioid"], ["Protection", "Clipguard anti-distortion"], ["Software", "Wave Link mixing"]],
+    "Capacitive mute button", "N/A",
+    "A clean-sounding USB microphone with anti-clipping protection and a built-in audio mixer app.", "Prevents loud-moment distortion"),
+
+  // ---- Gaming accessories ----
+  gear(801, "accessories", "Mice", "LOGITECH G", "PRO X SUPERLIGHT 2", 159, 4.8, "logitech-g-pro-x-superlight-2", "ESPORTS MOUSE",
+    [["Connection", "LIGHTSPEED wireless"], ["Sensor", "HERO 2"], ["Weight", "About 60 g"], ["Switches", "Hybrid optical-mechanical"]],
+    "Ultra-light wireless design", "60 g",
+    "An ultra-light wireless gaming mouse made for fast, precise play.", "Built for esports"),
+  gear(802, "accessories", "Mice", "RAZER", "DEATHADDER V3 PRO", 149, 4.7, "razer-deathadder-v3-pro", "ERGONOMIC MOUSE",
+    [["Connection", "HyperSpeed wireless"], ["Sensor", "Focus Pro optical"], ["Weight", "About 63 g"], ["Shape", "Ergonomic, right-handed"]],
+    "Ergonomic right-handed shape", "63 g",
+    "A light wireless mouse with the classic ergonomic DeathAdder shape.", "Comfortable for long sessions"),
+  gear(803, "accessories", "Mouse pads", "STEELSERIES", "QCK HEAVY XXL", 39, 4.7, "steelseries-qck-heavy-xxl", "DESK-WIDE PAD",
+    [["Size", "Extra-large desk mat"], ["Surface", "Micro-woven cloth"], ["Base", "Non-slip rubber"], ["Padding", "Thick cushioned base"]],
+    "Fits keyboard and mouse together", "N/A",
+    "An extra-large cloth mouse pad with a thick, non-slip base for keyboard and mouse.", "Smooth, consistent glide"),
+  gear(804, "accessories", "Mouse pads", "CORSAIR", "MM700 RGB EXTENDED", 59, 4.6, "corsair-mm700-rgb", "RGB DESK MAT",
+    [["Size", "Extended desk mat"], ["Lighting", "RGB edge lighting"], ["Surface", "Cloth gaming surface"], ["Extras", "USB passthrough"]],
+    "Built-in USB passthrough", "N/A",
+    "An extended RGB desk mat with a USB passthrough port for your mouse or headset.", "RGB lighting around the edge"),
+  gear(805, "accessories", "Controllers", "SONY", "DUALSENSE WIRELESS", 69, 4.8, "sony-dualsense", "HAPTIC FEEDBACK",
+    [["Platform", "PS5 and PC"], ["Feedback", "Haptics and adaptive triggers"], ["Audio", "Built-in mic and speaker"], ["Connection", "Bluetooth and USB-C"]],
+    "Haptic feedback", "N/A",
+    "The PS5 controller with haptic feedback and adaptive triggers, also works on PC.", "Adaptive triggers"),
+  gear(806, "accessories", "Controllers", "MICROSOFT", "XBOX WIRELESS CONTROLLER", 59, 4.7, "xbox-wireless-controller", "XBOX AND PC",
+    [["Platform", "Xbox, PC and mobile"], ["Connection", "Bluetooth and USB-C"], ["Grip", "Textured triggers and grips"], ["Share", "Dedicated share button"]],
+    "Hybrid D-pad", "N/A",
+    "The Xbox controller, with a textured grip and wireless play on Xbox, PC and mobile.", "Works on Xbox, PC and mobile"),
+  gear(807, "accessories", "Streaming", "ELGATO", "STREAM DECK MK.2", 149, 4.8, "elgato-stream-deck-mk2", "15 CUSTOM KEYS",
+    [["Keys", "15 customizable LCD keys"], ["Use", "Shortcuts and stream scenes"], ["Connection", "USB"], ["Design", "Interchangeable faceplate"]],
+    "One-press shortcuts", "N/A",
+    "A control pad with 15 LCD keys for scene switching, shortcuts and stream controls.", "Programmable one-press actions"),
+  gear(808, "accessories", "Streaming", "LOGITECH G", "C922 PRO STREAM WEBCAM", 79, 4.6, "logitech-c922-pro", "FULL HD WEBCAM",
+    [["Resolution", "1080p at 30 fps"], ["Mic", "Dual stereo microphones"], ["Mount", "Monitor clip and tripod thread"], ["Connection", "USB"]],
+    "Built-in stereo mics", "N/A",
+    "A Full HD webcam with built-in stereo microphones for streaming and video calls.", "Full HD video"),
+  gear(809, "accessories", "Desk gear", "CORSAIR", "ST100 RGB HEADSET STAND", 59, 4.6, "corsair-st100-rgb-stand", "RGB HEADSET STAND",
+    [["Lighting", "RGB base"], ["USB", "Built-in USB hub"], ["Fit", "Most over-ear headsets"], ["Base", "Weighted, non-slip"]],
+    "Built-in USB hub", "N/A",
+    "A weighted headset stand with RGB lighting and a built-in USB hub to keep your desk tidy.", "Frees up desk space"),
+  gear(810, "accessories", "Streaming", "ELGATO", "HD60 X CAPTURE CARD", 159, 4.7, "elgato-hd60-x", "CAPTURE CARD",
+    [["Capture", "1080p at 60 fps"], ["Passthrough", "Up to 4K at 60 fps"], ["Connection", "USB 3.0"], ["Use", "Console and PC capture"]],
+    "Low-latency passthrough", "N/A",
+    "A USB capture card for streaming and recording console or PC gameplay.", "Stream from console or PC")
+];

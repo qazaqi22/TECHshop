@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="SONY DUALSENSE WIRELESS">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16263a"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#97aec7" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<circle cx="400" cy="262" r="150" fill="#63e6f5" fill-opacity=".08"/>
+<g transform="translate(290 152) scale(1.1)" fill="none" stroke="#63e6f5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M62 70h76c22 0 34 24 38 54 3 22-9 30-22 20l-16-16H62l-16 16c-13 10-25 2-22-20 4-30 16-54 38-54z"/><path d="M70 96h20M80 86v20"/><circle cx="124" cy="92" r="5"/><circle cx="138" cy="104" r="5"/><circle cx="90" cy="120" r="8"/><circle cx="116" cy="120" r="8"/></g>
+<text x="400" y="424" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="3" fill="#8493a7">SONY</text>
+<text x="400" y="462" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="900" fill="#f4f7fb">DUALSENSE WIRELESS</text>
+</svg>
