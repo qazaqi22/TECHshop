@@ -1,0 +1,401 @@
+.games-page {
+  min-height: 100vh;
+  background: #101828;
+  color: white;
+  padding: 50px 6%;
+}
+
+.games-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Hero Section */
+.games-hero {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.games-eyebrow {
+  color: #06b6d4;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.games-hero h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.games-hero h1 span {
+  color: #06b6d4;
+}
+
+.games-hero p {
+  color: #aab4c3;
+  line-height: 1.7;
+}
+
+/* Games Heading */
+.games-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.games-heading h2 {
+  font-size: 26px;
+}
+
+.games-heading a {
+  color: #06b6d4;
+  text-decoration: none;
+}
+
+/* Games Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Game Card */
+.game-card {
+  background: #1b2638;
+  border: 1px solid #344256;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-6px);
+  border-color: #06b6d4;
+  box-shadow: 0 8px 25px rgba(6, 182, 212, 0.15);
+}
+
+/* Game Image */
+.game-image {
+  height: 190px;
+  overflow: hidden;
+  background: #1e293b;
+}
+
+.game-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.game-card:hover .game-image img {
+  transform: scale(1.05);
+}
+
+/* Game Information */
+.game-info {
+  padding: 22px;
+}
+
+.game-details {
+  display: flex;
+  justify-content: space-between;
+  color: #06b6d4;
+  font-size: 14px;
+}
+
+.game-info h3 {
+  font-size: 21px;
+  margin: 18px 0 10px;
+}
+
+.game-info p {
+  color: #aab4c3;
+  min-height: 45px;
+  line-height: 1.6;
+}
+
+/* Price and Button */
+.game-buy {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.game-price {
+  color: #06b6d4;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.game-buy a {
+  background: #06b6d4;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.game-buy a:hover {
+  background: #0891b2;
+}
+
+/* Game Details View */
+.game-back-btn {
+  background: transparent;
+  color: #06b6d4;
+  border: 1px solid #06b6d4;
+  padding: 8px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.game-back-btn:hover {
+  background: #06b6d4;
+  color: #101828;
+}
+
+.game-showcase {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 32px;
+  background: #1b2638;
+  border: 1px solid #344256;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 32px;
+}
+
+.game-showcase-media {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-showcase-media img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #344256;
+}
+
+.game-showcase-caption {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8ea0b5;
+}
+
+.game-showcase-eyebrow {
+  color: #06b6d4;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.game-showcase-title {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.game-showcase-rating {
+  color: #38bdf8;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.game-showcase-desc {
+  color: #aab4c3;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.game-quick-specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.game-spec-box {
+  background: #131c2c;
+  border: 1px solid #2b3a50;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.game-spec-box span {
+  font-size: 11px;
+  color: #8ea0b5;
+  letter-spacing: 1px;
+}
+
+.game-spec-box strong {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.game-showcase-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid #2b3a50;
+  padding-top: 18px;
+}
+
+.game-showcase-price-row small {
+  color: #8ea0b5;
+  letter-spacing: 1px;
+}
+
+.game-showcase-price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.game-stock-note {
+  font-size: 13px;
+  color: #2dd4bf;
+}
+
+.game-showcase-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.game-btn-primary {
+  background: #06b6d4;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.game-btn-secondary {
+  background: transparent;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 11px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.game-full-specs,
+.game-related-section {
+  background: #1b2638;
+  border: 1px solid #344256;
+  border-radius: 14px;
+  padding: 26px;
+  margin-bottom: 28px;
+}
+
+.game-full-specs h3,
+.game-related-section h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.game-specs-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.game-specs-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 4px;
+  border-bottom: 1px solid #2b3a50;
+}
+
+.game-specs-row span {
+  color: #94a3b8;
+}
+
+.game-specs-row strong {
+  color: #f8fafc;
+  text-align: right;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .game-showcase {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .games-hero h1 {
+    font-size: 32px;
+  }
+
+  .games-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.game-image {
+  position: relative;
+}
+
+.game-image img {
+  object-position: top center;
+}
+
+.game-wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(16, 24, 40, 0.75);
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  z-index: 2;
+}
+
+.game-wishlist-btn:hover {
+  transform: scale(1.08);
+  background: rgba(16, 24, 40, 0.92);
+  border-color: #06b6d4;
+}
+
+.game-wishlist-btn.active {
+  color: #ef4444;
+  border-color: #ef4444;
+  background: rgba(16, 24, 40, 0.94);
+}

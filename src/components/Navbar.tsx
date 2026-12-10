@@ -20,6 +20,8 @@ export default function Navbar() {
       <nav className="nav-row container">
         <div className="nav-links">
           <NavLink to="/">Home</NavLink>
+          <NavLink to="/games">Games</NavLink>
+         <NavLink to="/contact">Contact Us</NavLink>
           <NavLink to="/category/laptops">Laptops</NavLink>
           <NavLink to="/category/desktops">Desktops</NavLink>
           <NavLink to="/category/monitors">Monitors</NavLink>
