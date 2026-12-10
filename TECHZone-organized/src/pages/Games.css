@@ -1,0 +1,140 @@
+
+.games-page {
+  min-height: 100vh;
+  background: #101828;
+  color: white;
+  padding: 50px 6%;
+}
+
+.games-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.games-hero {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.games-hero .eyebrow {
+  color: #06b6d4;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.games-hero h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.games-hero h1 span {
+  color: #06b6d4;
+}
+
+.games-hero p {
+  color: #aab4c3;
+  line-height: 1.7;
+}
+
+.games-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.games-heading a {
+  color: #06b6d4;
+  text-decoration: none;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.game-card {
+  background: #1b2638;
+  border: 1px solid #344256;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: #06b6d4;
+}
+
+.game-image {
+  height: 180px;
+  background: linear-gradient(135deg, #164e63, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+}
+
+.game-info {
+  padding: 22px;
+}
+
+.game-details {
+  display: flex;
+  justify-content: space-between;
+  color: #06b6d4;
+  font-size: 14px;
+}
+
+.game-info h3 {
+  font-size: 21px;
+  margin: 18px 0 10px;
+}
+
+.game-info p {
+  color: #aab4c3;
+  min-height: 45px;
+  line-height: 1.6;
+}
+
+.game-buy {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.game-price {
+  color: #06b6d4;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.game-buy a {
+  background: #06b6d4;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+
+.game-buy a:hover {
+  background: #0891b2;
+}
+
+@media (max-width: 800px) {
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .games-hero h1 {
+    font-size: 32px;
+  }
+}
