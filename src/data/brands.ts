@@ -1,8 +1,7 @@
 import type { Laptop } from "../types/Laptop";
 import { categoryLabel } from "./categories";
 
-// A product's `brand` text can be a product line ("ASUS ROG", "ASUS ZEPHYRUS"...).
-// The brands page groups by the company, which is the first word of that text.
+
 const DISPLAY_NAMES: Record<string, string> = {
   ASUS: "ASUS", MSI: "MSI", HP: "HP", LG: "LG", NZXT: "NZXT", ORIGIN: "Origin PC",
   DXRACER: "DXRacer", ANDASEAT: "AndaSeat", HYPERX: "HyperX", STEELSERIES: "SteelSeries",
