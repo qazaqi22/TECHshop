@@ -29,7 +29,8 @@ export default function Brands() {
     {!company && <div className="brand-directory">
       {visible.map(c => {
         const products = c.products.filter(p => p.sourceUrl);
-        const featured = products[0];
+        const preferredIds: Record<string, number> = { asus: 213, acer: 216, shure: 703, razer: 802 };
+        const featured = products.find(p => p.id === preferredIds[c.slug]) ?? products[0];
         const from = products.length ? Math.min(...products.map(p => p.price)) : undefined;
         return <Link className="brand-tile" key={c.slug} to={href(c.slug)}>
           {featured && <div className="brand-tile-image"><ProductImage key={featured.id} product={featured} /></div>}
