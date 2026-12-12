@@ -1,6 +1,8 @@
 import type { Laptop } from "../types/Laptop";
 import { laptops } from "./laptops";
 import { gearProducts } from "./gear";
+import { updateVerifiedGear } from "./verifiedGear";
+import { monitorProducts } from "./monitorProducts";
 
 // Additional store inventory. The same reusable product model powers every category.
 const makeProduct = (
@@ -20,10 +22,7 @@ export const otherProducts: Laptop[] = [
   makeProduct(103,"desktops","CORSAIR","ONE i500 COMPACT PC",3199,"https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85","SMALL FORM FACTOR","Intel Core i9-14900K","NVIDIA RTX 4080","64GB DDR5","2TB NVMe SSD","Compact premium chassis","Liquid-cooled design","7.5 kg","A space-saving desktop combining workstation-class power with a refined compact design.","Designed for demanding creative apps"),
   makeProduct(104,"desktops","HP OMEN","OMEN 45L GAMING DESKTOP",2199,"https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85","GAMING READY","Intel Core i7-14700F","NVIDIA RTX 4070 Ti","32GB DDR5","1TB NVMe SSD","45L tower · 4K output","Cryo Chamber cooling","18 kg","A versatile gaming tower with room for upgrades and a powerful graphics platform.","Smooth high-refresh gaming"),
   // Monitors
-  makeProduct(201,"monitors","SAMSUNG","ODYSSEY OLED G8 34-INCH",899,"https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85","OLED ULTRAWIDE","N/A","N/A","N/A","N/A","34-inch QD-OLED · 175Hz · UWQHD","Adaptive sync","6.1 kg","An immersive curved OLED display with rich contrast and fluid motion for gaming and work.","175Hz refresh rate"),
-  makeProduct(202,"monitors","LG ULTRAGEAR","27GR95QE OLED GAMING",699,"https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85","240HZ OLED","N/A","N/A","N/A","N/A","27-inch OLED · QHD · 240Hz","Adaptive sync","6.2 kg","A fast OLED gaming monitor with deep blacks and responsive motion clarity.","240Hz refresh rate"),
-  makeProduct(203,"monitors","ASUS ROG","SWIFT PG32UCDM 4K OLED",1299,"https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1200&q=85","4K OLED","N/A","N/A","N/A","N/A","32-inch 4K QD-OLED · 240Hz","Advanced thermal design","8.1 kg","A premium 4K OLED monitor for detailed visuals, competitive gaming and creative workflows.","4K at 240Hz"),
-  makeProduct(204,"monitors","DELL","ALIENWARE AW2725DF",799,"https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85","QHD FAST OLED","N/A","N/A","N/A","N/A","27-inch QD-OLED · QHD · 360Hz","Adaptive sync","6.7 kg","A high-refresh QD-OLED display built for fast-paced competitive games.","360Hz refresh rate"),
+  ...monitorProducts,
   // Keyboards
   makeProduct(301,"keyboards","KEYCHRON","Q1 MAX WIRELESS",199,"https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=85","WIRELESS MECHANICAL","N/A","N/A","N/A","N/A","75% layout · Hot-swappable","Gasket mount","1.8 kg","A customizable mechanical keyboard with wireless connectivity and a compact layout.","Tri-mode wireless connectivity"),
   makeProduct(302,"keyboards","LOGITECH G","G PRO X TKL LIGHTSPEED",179,"https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=1200&q=85","ESPORTS READY","N/A","N/A","N/A","N/A","Tenkeyless · RGB · Mechanical","Low-latency wireless","1.1 kg","A tournament-focused keyboard designed for responsive control and a compact desk setup.","LIGHTSPEED wireless"),
@@ -41,4 +40,4 @@ export const otherProducts: Laptop[] = [
   makeProduct(504,"consoles","MICROSOFT","XBOX SERIES S 1TB",349,"https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=1200&q=85","COMPACT CONSOLE","Custom AMD Zen 2","AMD RDNA 2","10GB GDDR6","1TB SSD","1440p · Up to 120fps","Compact thermal design","1.9 kg","A compact digital console offering quick loading and smooth next-generation gaming.","Quick Resume support")
 ];
 
-export const allProducts: Laptop[] = [...laptops, ...otherProducts, ...gearProducts];
+export const allProducts: Laptop[] = [...laptops, ...otherProducts, ...gearProducts.map(updateVerifiedGear)];

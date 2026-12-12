@@ -1,4 +1,5 @@
 import "../styles/LaptopCard.css";
+import ProductImage from "./ProductImage";
 import { Link } from "react-router-dom";
 import type { Laptop } from "../types/Laptop";
 import { useStore } from "../context/StoreContext";
@@ -16,7 +17,7 @@ export default function LaptopCard({ laptop }: { laptop: Laptop }) {
     : [laptop.graphics, laptop.processor, laptop.display, laptop.ram].filter((value) => !isNA(value));
   return <article className="product-card">
     <div className="product-image-wrap">
-      <Link to={`/product/${laptop.id}`}><img src={laptop.image} alt={laptop.name} loading="lazy" /></Link>
+      <Link to={`/product/${laptop.id}`}><ProductImage key={laptop.image} product={laptop} /></Link>
       <span className="product-badge">{laptop.badge}</span>
       {oldPrice && <span className="sale-tag">SALE -{percent}%</span>}
       <button className={`heart-button ${isWishlisted(laptop.id) ? "active" : ""}`} onClick={() => toggleWishlist(laptop.id)} aria-label="Toggle wishlist">{isWishlisted(laptop.id) ? "♥" : "♡"}</button>
@@ -24,7 +25,7 @@ export default function LaptopCard({ laptop }: { laptop: Laptop }) {
     <div className="product-info">
       <p className="eyebrow">{laptop.brand}</p>
       <Link className="product-name" to={`/product/${laptop.id}`}>{laptop.name}</Link>
-      <div className="rating">★ {laptop.rating}</div>
+      {!laptop.sourceUrl && <div className="rating">★ {laptop.rating}</div>}
       <div className="spec-mini">{specs.map((value) => <span key={value}>• {value}</span>)}</div>
       {!isNA(laptop.benchmark) && <div className="benchmark">{laptop.benchmark}</div>}
       {!isNA(laptop.cooling) && <p className="muted small">{compute ? "Cooling" : "Feature"}: {laptop.cooling}</p>}
@@ -35,6 +36,7 @@ export default function LaptopCard({ laptop }: { laptop: Laptop }) {
           {oldPrice && <><s className="old-price">${oldPrice.toLocaleString("en-US")}</s><span className="save-pill">Save ${(oldPrice - laptop.price).toLocaleString("en-US")}</span></>}
         </div>
         <Link to={`/product/${laptop.id}`}>View full specifications →</Link>
+        {laptop.sourceUrl && <a className="reference-price" href={laptop.sourceUrl} target="_blank" rel="noreferrer">Retail price reference ↗</a>}
       </div>
       <button className="button add-button" onClick={() => addToCart(laptop)}>Add to cart</button>
     </div>
