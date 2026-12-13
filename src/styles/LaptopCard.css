@@ -23,3 +23,9 @@
 .old-price{color:var(--muted);font-size:13px;font-weight:600}
 .product-bottom .price-row strong{font-size:23px}
 .save-pill{background:#2b1520;color:#ff8aa8;font-size:10px;font-weight:900;padding:4px 8px;border-radius:20px}
+
+/* Catalogue product photos are shown in full, without cropping the stand. */
+.product-image-wrap:has(.verified-product-photo),.detail-image:has(.verified-product-photo),.related-image:has(.verified-product-photo){background:#f4f5f7}
+.product-image-wrap img.verified-product-photo,.detail-image img.verified-product-photo,.related-image img.verified-product-photo{object-fit:contain;padding:13px}
+.product-photo-unavailable{display:flex;height:100%;min-height:160px;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:12px;gap:6px;padding:14px}
+.product-photo-unavailable span{font-size:10px}.product-bottom .reference-price,.detail-note a{color:var(--cyan);font-size:10px;text-decoration:underline;text-underline-offset:3px}
