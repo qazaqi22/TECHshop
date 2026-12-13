@@ -141,7 +141,8 @@ export default function Home() {
             From powerful PCs to professional gaming accessories,
             find the right equipment for your next level.
           </p>
-          <Link to="/category/desktops">EXPLORE PRODUCTS →</Link>
+          <Link to="/category/desktops" className="hero-btn">EXPLORE DESKTOPS →</Link>
+   
         </div>
       </section>
     </main>

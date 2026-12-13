@@ -21,7 +21,7 @@ export default function Navbar() {
         <div className="nav-links">
           <NavLink to="/">Home</NavLink>
           <NavLink to="/games">Games</NavLink>
-         <NavLink to="/contact">Contact Us</NavLink>
+         
           <NavLink to="/category/laptops">Laptops</NavLink>
           <NavLink to="/category/desktops">Desktops</NavLink>
           <NavLink to="/category/monitors">Monitors</NavLink>
@@ -33,6 +33,7 @@ export default function Navbar() {
           <NavLink to="/category/offers">Offers</NavLink>
           <NavLink to="/brands">Brands</NavLink>
           <NavLink to="/about">About Us</NavLink>
+          <NavLink to="/contact">Contact Us</NavLink>
         </div>
         <span className="dispatch"><i /> LIVE DISPATCH: ONLINE</span>
       </nav>
