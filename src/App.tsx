@@ -11,7 +11,7 @@ import Wishlist from "./pages/Wishlist";
 import Account from "./pages/Account";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-
+import Games from "./pages/Games";
 export default function App() {
   return <div className="app-shell">
     <ScrollToTop />
@@ -30,6 +30,7 @@ export default function App() {
       <Route path="/account" element={<Account />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact />} />
+      <Route path="/games" element={<Games />} />
       <Route path="*" element={<main className="container empty-state"><h1>404 - Page not found</h1><a href="/">Go home</a></main>} />
     </Routes>
     <Footer />
