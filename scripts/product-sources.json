@@ -1,0 +1,158 @@
+[
+  {
+    "id": 210,
+    "brand": "AOC",
+    "name": "Q27G40XMN",
+    "price": 199.99,
+    "source": "https://www.bhphotovideo.com/c/product/1979236-REG/aoc_q27g40xmn_27_mini_led_qhd_180hz.html",
+    "photo": "https://cdn.sanity.io/images/hf5b3axp/production/5514ce95283cae3f2b8490a8e8164eaea3ea2a5b-5280x4920.png?auto=format&fit=max&w=1920"
+  },
+  {
+    "id": 211,
+    "brand": "AOC",
+    "name": "27G4HX2",
+    "price": 139.99,
+    "photo": "https://cdn.sanity.io/images/hf5b3axp/production/5514ce95283cae3f2b8490a8e8164eaea3ea2a5b-5280x4920.png?auto=format&fit=max&w=1920",
+    
+  },
+  {
+    "id": 212,
+    "brand": "SAMSUNG",
+    "name": "S39GD LS27D392GANXZA",
+    "price": 89.99,
+    "source": "https://www.bhphotovideo.com/c/product/1993080-REG/samsung_ls27d392ganxza_27_full_hd_curved.html",
+    "photo": "https://media.power-cdn.net/images/h-b62200710b1a09f80121c4009d22c19c/products/4256787/4256787_6_600x600_w_g.webp"
+  },
+  {
+    "id": 213,
+    "brand": "ASUS ROG",
+    "name": "Strix OLED XG27AQDMG Gen 2",
+    "price": 599,
+    "source": "https://www.bhphotovideo.com/c/product/1957474-REG/asus_xg27aqdmgr_27_rog_swift_oled.html",
+    "photo": "https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big%2C%2C2026/2/pr_2026_2_9_6_40_18_802_03.jpg"
+  },
+  {
+    "id": 214,
+    "brand": "ASUS ROG",
+    "name": "Swift OLED PG32UCWM",
+    "price": 1399,
+    "source": "https://www.bhphotovideo.com/c/product/1995317-REG/asus_pg32ucwm_rog_32_4k_240hz.html",
+    "photo": "https://press.asus.com/assets/w_1920%2Ch_1920/30dd7354-09de-43da-95c5-480cf625ea36/ROG%20Swift%20OLED%20PG32UCWM%20_F.png"
+  },
+  {
+    "id": 215,
+    "brand": "ACER",
+    "name": "AOPEN 27MGB0U P1BIIP",
+    "price": 119.99,
+    "source": "https://www.bhphotovideo.com/c/product/1998722-REG/acer_um_hm0aa_101_27_wqhd_ips_144hz.html",
+    "photo": "",
+    "alternatePages": [
+      "https://www.swingcomputers.com/products/acer-aopen-27mgb0u-p1biip-27-in-1440p-144-hz-gaming-monitor-307285003303",
+      "https://store.acer.com/ja-jp/acer-27mgb0up1biip"
+    ]
+  },
+  {
+    "id": 216,
+    "brand": "ACER",
+    "name": "Nitro XF320QK P0bmiiphx",
+    "price": 269.99,
+    "source": "https://www.bhphotovideo.com/c/product/2010254-REG/acer_um_jx0aa_002_31_5_nitro_xf320qk_p0bmiiphx.html",
+    "photo": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7fa195ab-7a0e-49c8-a235-16f4768447ea.png"
+  },
+  {
+    "id": 217,
+    "brand": "MSI",
+    "name": "MAG 272QP QD-OLED X50",
+    "price": 649.99,
+    "source": "https://www.bhphotovideo.com/c/product/1917369-REG/msi_mag_272qp_qd_oled_x50_27_qd_oled_500hz_gaming.html",
+    "photo": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2025/MAG272QPQDOLEDX50/MAG272QPQDOLEDX50-2-400x400.png"
+  },
+  {
+    "id": 218,
+    "brand": "MSI",
+    "name": "MAG 274QF E20",
+    "price": 159.99,
+    "source": "https://www.bhphotovideo.com/c/product/1985073-REG/msi_mag274qfe20_27_qhd_rapid_ips.html",
+    "photo": "https://kccshop.vn/media/product/250-14150-m--n-h--nh-gaming-msi-mag-274qf-e20--27in--qhd--ips--200hz--0-5ms-_20260303150714_2_main.jpeg"
+  },
+  {
+    "id": 219,
+    "brand": "ACER",
+    "name": "CZ342CUR J0bmiphuzx",
+    "price": 219.99,
+    "source": "https://www.bhphotovideo.com/c/product/2001237-REG/acer_um_cc2aa_001_cz342cur_j0bmiphuzx_34_ultrawide.html",
+    "photo": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_154825214?align=center&cdx=536&cdy=402&cox=0&coy=0&ex=536&ey=402&format=jpg&quality=80&resizesource=&sp=yes&strip=yes&trim=&unsharp=1.5x1+0.7+0.02&x=536&y=402"
+  },
+  {
+    "id": 220,
+    "brand": "ASUS ROG",
+    "name": "Swift OLED PG32UCDMR",
+    "price": 1299.99,
+    "source": "https://www.bhphotovideo.com/c/product/1909662-REG/asus_pg32ucdmr_rog_swift_32_4k.html",
+    "photo": "https://down-th.img.susercontent.com/file/sg-11134201-8226i-mhq3leoa7bidb7"
+  },
+  {
+    "id": 221,
+    "brand": "MSI",
+    "name": "MPG 271QRX QD-OLED",
+    "price": 629.99,
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlMcUH_WQZwu8cjq9y3H_tf3Bt3cXPvu9bfadLFX0JDHIec_Gnay6_Ts&s=10",
+    "photo": "https://www.euronics.lv/UserFiles/Products/Images/425059-640025.png"
+  },
+  {
+    "id": 222,
+    "brand": "SAMSUNG",
+    "name": "Odyssey G9 G91F",
+    "price": 999.99,
+    "source": "https://www.bhphotovideo.com/c/product/1892518-REG/samsung_ls49fg910enxza_49_odyssey_qd_oled_g91sd.html",
+    "photo": "https://shop.samsung.com/ie/images/products/30072/35025/2000x2000/LS49FG910EUXXU.png"
+  },
+  {
+    "id": 223,
+    "brand": "SAMSUNG",
+    "name": "ViewFinity S50GC",
+    "price": 189.99,
+    "source": "https://www.bhphotovideo.com/c/product/1736766-REG/samsung_ls34c502ganxza_s34c50_34_21_9_freesync.html",
+    "photo": "https://cf-images.dustin.eu/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D75%2Cwidth%3D828%2Cfit%3Dcontain/image/d2000010011425066/samsung-viewfinity-s50gc-34-3440-1440pixels-va-219-100hz.jpeg"
+  },
+  {
+    "id": 224,
+    "brand": "LG",
+    "name": "UltraFine 40WT95UF-W",
+    "price": 1599.99,
+    "source": "https://www.bhphotovideo.com/c/product/1951545-REG/lg_40wt95uf_w_40_ultrafine_wuhd_5k2k.html",
+    "photo": "https://cf-images.dustin.eu/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D75%2Cwidth%3D828%2Cfit%3Dcontain/image/d2000010011587260/d2000010011587260.jpg"
+  },
+  {
+    "id": 801,
+    "brand": "LOGITECH G",
+    "name": "PRO X SUPERLIGHT 2 (White)",
+    "price": 129.99,
+    "source": "https://www.bhphotovideo.com/c/product/1785647-REG/logitech_910_006636_pro_x_superlight_2.html",
+    "photo": "https://img.pchome.com.tw/cs/items/DCBE2GA900GO5VR/000001_1773273149.jpg?width=640"
+  },
+  {
+    "id": 802,
+    "brand": "RAZER",
+    "name": "DeathAdder V3 Pro (Black)",
+    "price": 79.99,
+    "source": "https://www.bhphotovideo.com/c/product/1851352-REG/razer_rz01_04630100_r3u1_deathadder_v3_pro_ergonomic.html",
+    "photo": "https://xstore.md/images/product/2025/04/wireless-gaming-mouse-razer-deathadder-v3-pro-2-xstore-md-69.jpg"
+  },
+  {
+    "id": 703,
+    "brand": "SHURE",
+    "name": "MV7+ (Black)",
+    "price": 255,
+    "source": "https://www.bhphotovideo.com/c/product/1808586-REG/shure_mv7_k_podcast_microphone.html",
+    "photo": "https://soundium.com/cdn/shop/files/shure-mv7-plus-3.jpg?v=1782125580&width=800"
+  },
+  {
+    "id": 807,
+    "brand": "ELGATO",
+    "name": "Stream Deck MK.2 (Black)",
+    "price": 119.99,
+    "source": "https://www.bhphotovideo.com/c/product/1709816-REG/elgato_10gba9901_stream_deck_mk_2_black.html",
+    "photo": "https://s3.us-east-1.amazonaws.com/product-image-bucket-prod-us/598719-Product-1-I-637974606177326353.jpg"
+  }
+]
