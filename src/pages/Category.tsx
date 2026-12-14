@@ -68,7 +68,7 @@ export default function Category() {
     return list;
   }, [key, search, activeTab]);
 
-  return <main className="container standard-page">
+  return <main className={`container standard-page${key === "monitors" ? " monitors-page" : ""}`}>
     <p className="eyebrow">{key === "offers" ? "ON SALE NOW" : "HARDWARE CATALOGUE"}</p>
     <h1>{search ? `SEARCH RESULTS FOR "${search}"` : info.title}</h1>
     <p className="muted category-description">{info.description}</p>
