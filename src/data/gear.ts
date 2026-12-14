@@ -14,6 +14,8 @@ const gear = (
   cooling: feature, weight, description, benchmark: note
 });
 
+const forPlatform = (platform: string, product: Laptop): Laptop => ({ ...product, platform });
+
 export const gearProducts: Laptop[] = [
   // ---- Gaming chairs ----
   gear(601, "chairs", "", "SECRETLAB", "TITAN EVO", 549, 4.9, "secretlab-titan-evo", "BEST SELLER",
@@ -76,14 +78,14 @@ export const gearProducts: Laptop[] = [
     [["Size", "Extended desk mat"], ["Lighting", "RGB edge lighting"], ["Surface", "Cloth gaming surface"], ["Extras", "USB passthrough"]],
     "Built-in USB passthrough", "N/A",
     "An extended RGB desk mat with a USB passthrough port for your mouse or headset.", "RGB lighting around the edge"),
-  gear(805, "accessories", "Controllers", "SONY", "DUALSENSE WIRELESS", 69, 4.8, "sony-dualsense", "HAPTIC FEEDBACK",
+  forPlatform("PlayStation", gear(805, "accessories", "Controllers", "SONY", "DUALSENSE WIRELESS", 69, 4.8, "sony-dualsense", "HAPTIC FEEDBACK",
     [["Platform", "PS5 and PC"], ["Feedback", "Haptics and adaptive triggers"], ["Audio", "Built-in mic and speaker"], ["Connection", "Bluetooth and USB-C"]],
     "Haptic feedback", "N/A",
-    "The PS5 controller with haptic feedback and adaptive triggers, also works on PC.", "Adaptive triggers"),
-  gear(806, "accessories", "Controllers", "MICROSOFT", "XBOX WIRELESS CONTROLLER", 59, 4.7, "xbox-wireless-controller", "XBOX AND PC",
+    "The PS5 controller with haptic feedback and adaptive triggers, also works on PC.", "Adaptive triggers")),
+  forPlatform("Xbox", gear(806, "accessories", "Controllers", "MICROSOFT", "XBOX WIRELESS CONTROLLER", 59, 4.7, "xbox-wireless-controller", "XBOX AND PC",
     [["Platform", "Xbox, PC and mobile"], ["Connection", "Bluetooth and USB-C"], ["Grip", "Textured triggers and grips"], ["Share", "Dedicated share button"]],
     "Hybrid D-pad", "N/A",
-    "The Xbox controller, with a textured grip and wireless play on Xbox, PC and mobile.", "Works on Xbox, PC and mobile"),
+    "The Xbox controller, with a textured grip and wireless play on Xbox, PC and mobile.", "Works on Xbox, PC and mobile")),
   gear(807, "accessories", "Streaming", "ELGATO", "STREAM DECK MK.2", 149, 4.8, "elgato-stream-deck-mk2", "15 CUSTOM KEYS",
     [["Keys", "15 customizable LCD keys"], ["Use", "Shortcuts and stream scenes"], ["Connection", "USB"], ["Design", "Interchangeable faceplate"]],
     "One-press shortcuts", "N/A",
@@ -99,5 +101,34 @@ export const gearProducts: Laptop[] = [
   gear(810, "accessories", "Streaming", "ELGATO", "HD60 X CAPTURE CARD", 159, 4.7, "elgato-hd60-x", "CAPTURE CARD",
     [["Capture", "1080p at 60 fps"], ["Passthrough", "Up to 4K at 60 fps"], ["Connection", "USB 3.0"], ["Use", "Console and PC capture"]],
     "Low-latency passthrough", "N/A",
-    "A USB capture card for streaming and recording console or PC gameplay.", "Stream from console or PC")
+    "A USB capture card for streaming and recording console or PC gameplay.", "Stream from console or PC"),
+
+  forPlatform("PlayStation", gear(817, "accessories", "Controllers", "SONY", "DUALSENSE EDGE", 199, 4.7, "sony-dualsense-edge", "PRO CONTROLLER",
+    [["Platform", "PS5 and PC"], ["Sticks", "Replaceable stick modules"], ["Buttons", "Remappable back buttons"], ["Profiles", "Custom control profiles"]],
+    "Replaceable stick modules", "N/A",
+    "A pro-grade PS5 controller with back buttons, adjustable triggers and replaceable stick modules.", "Built for competitive play")),
+  forPlatform("Xbox", gear(818, "accessories", "Controllers", "MICROSOFT", "XBOX ELITE WIRELESS CONTROLLER SERIES 2", 179, 4.7, "xbox-elite-series-2", "ELITE CONTROLLER",
+    [["Platform", "Xbox, PC and mobile"], ["Thumbsticks", "Adjustable tension"], ["Paddles", "4 swappable paddles"], ["Battery", "Up to 40 hours"]],
+    "Swappable components", "N/A",
+    "A premium Xbox controller with adjustable-tension thumbsticks, paddles and a rechargeable battery.", "Up to 40-hour battery life")),
+  forPlatform("Nintendo", gear(819, "accessories", "Controllers", "NINTENDO", "SWITCH 2 PRO CONTROLLER", 89, 4.7, "nintendo-switch-2-pro-controller", "SWITCH 2 PRO",
+    [["Platform", "Nintendo Switch 2"], ["Buttons", "Assignable back buttons"], ["Features", "Rumble and motion controls"], ["Audio", "3.5 mm headphone jack"]],
+    "Assignable back buttons", "N/A",
+    "A full-size controller for Nintendo Switch 2 with assignable back buttons and motion controls.", "Comfortable for long sessions")),
+  gear(821, "accessories", "Mice", "RAZER", "DEATHADDER ELITE", 69, 4.6, "razer-deathadder-elite", "ERGONOMIC CLASSIC",
+    [["Sensor", "16,000 DPI optical"], ["Switches", "Razer mechanical, 50M clicks"], ["Buttons", "7 programmable"], ["Connection", "Wired USB"]],
+    "Ergonomic right-handed shape", "105 g",
+    "A wired esports mouse with a proven ergonomic shape, a 16,000 DPI optical sensor and durable switches.", "Ergonomic esports design"),
+  gear(822, "accessories", "Keyboards", "LOGITECH G", "PRO MECHANICAL GAMING KEYBOARD", 129, 4.7, "logitech-g-pro-keyboard", "TENKEYLESS",
+    [["Layout", "Tenkeyless"], ["Switches", "GX Blue clicky"], ["Lighting", "LIGHTSYNC RGB"], ["Cable", "Detachable micro-USB"]],
+    "Compact tournament design", "980 g",
+    "A compact tenkeyless mechanical keyboard built for esports, with clicky switches and per-key RGB lighting.", "Built for tournaments"),
+  gear(823, "accessories", "Streaming", "ELGATO", "STREAM DECK +", 199, 4.7, "elgato-stream-deck-plus", "DIALS AND KEYS",
+    [["Keys", "8 customizable LCD keys"], ["Dials", "4 push dials"], ["Touch strip", "Customizable touch strip"], ["Connection", "USB-C"]],
+    "Dials for audio and lighting", "465 g",
+    "A stream controller with LCD keys, dials and a touch strip to control apps, audio and lighting.", "Control your stream at a touch"),
+  gear(824, "accessories", "Streaming", "ELGATO", "HD60 S CAPTURE CARD", 149, 4.5, "elgato-hd60-s", "1080P60 CAPTURE",
+    [["Capture", "1080p at 60 fps"], ["Passthrough", "Low-latency HDMI passthrough"], ["Connection", "USB 3.0 (USB-C)"], ["Inputs", "HDMI in and out"]],
+    "Low-latency instant gameview", "N/A",
+    "An external USB capture card for recording and streaming console gameplay in 1080p at 60 fps.", "Stream from PS5, Xbox or Switch")
 ];

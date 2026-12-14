@@ -11,7 +11,7 @@ import Wishlist from "./pages/Wishlist";
 import Account from "./pages/Account";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import Games from "./pages/Games";
+
 export default function App() {
   return <div className="app-shell">
     <ScrollToTop />
@@ -23,6 +23,9 @@ export default function App() {
       <Route path="/category/keyboards" element={<Navigate to="/category/keyboards-mics" replace />} />
       <Route path="/category/mics" element={<Navigate to="/category/keyboards-mics?type=mics" replace />} />
       <Route path="/category/:category" element={<Category />} />
+      <Route path="/gaming-accessories" element={<Navigate to="/category/gaming-accessories" replace />} />
+      <Route path="/consoles" element={<Navigate to="/category/consoles" replace />} />
+      <Route path="/offers" element={<Navigate to="/category/offers" replace />} />
       <Route path="/brands" element={<Brands />} />
       <Route path="/brands/:company" element={<Brands />} />
       <Route path="/cart" element={<Cart />} />
@@ -30,7 +33,6 @@ export default function App() {
       <Route path="/account" element={<Account />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact />} />
-      <Route path="/games" element={<Games />} />
       <Route path="*" element={<main className="container empty-state"><h1>404 - Page not found</h1><a href="/">Go home</a></main>} />
     </Routes>
     <Footer />

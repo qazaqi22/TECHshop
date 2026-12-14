@@ -7,6 +7,8 @@ export const offers: Record<number, number> = {
   5: 2499,    // Zephyrus G16
   6: 2199,    // Predator Helios 16
   104: 2499,  // OMEN 45L
+  202: 799,   // LG UltraGear 27GR95QE
+  204: 899,   // Alienware AW2725DF
   302: 219,   // Logitech G PRO X TKL
   303: 269,   // Razer BlackWidow V4 Pro
   401: 399,   // Sony WH-1000XM5
@@ -17,6 +19,12 @@ export const offers: Record<number, number> = {
   702: 169,   // Blue Yeti
   803: 49,    // SteelSeries QcK Heavy XXL
   805: 79,    // DualSense
+  503: 379,
+  505: 799,
+  508: 499,
+  817: 219,
+  818: 199,
+  821: 79,
   808: 99     // Logitech C922
 };
 
