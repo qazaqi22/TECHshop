@@ -32,11 +32,13 @@ export default function Brands() {
         const preferredIds: Record<string, number> = { asus: 213, acer: 216, shure: 703, razer: 802 };
         const featured = products.find(p => p.id === preferredIds[c.slug]) ?? products[0];
         const from = products.length ? Math.min(...products.map(p => p.price)) : undefined;
-        return <Link className="brand-tile" key={c.slug} to={href(c.slug)}>
-          {featured && <div className="brand-tile-image"><ProductImage key={featured.id} product={featured} /></div>}
-          <div className="brand-tile-copy"><h2>{c.name}</h2><p>{c.categories.join(" · ")}</p>
-            <span>{from !== undefined ? `From $${from.toLocaleString("en-US", { minimumFractionDigits: 2 })}` : `${c.products.length} products`}</span><span className="brand-tile-link">Explore →</span></div>
-        </Link>;
+        return <div className="brand-tile" key={c.slug}>
+          {featured && <Link className="brand-tile-image" to={`/product/${featured.id}`} aria-label={`${featured.brand} ${featured.name}`}>
+            <ProductImage key={featured.id} product={featured} />
+          </Link>}
+          <Link className="brand-tile-copy" to={href(c.slug)}><h2>{c.name}</h2><p>{c.categories.join(" · ")}</p>
+            <span>{from !== undefined ? `From $${from.toLocaleString("en-US", { minimumFractionDigits: 2 })}` : `${c.products.length} products`}</span><span className="brand-tile-link">Explore →</span></Link>
+        </div>;
       })}
     </div>}
     {company && !selected && <div className="empty-state"><h2>Brand not found</h2><Link className="button" to="/brands">See all brands</Link></div>}
