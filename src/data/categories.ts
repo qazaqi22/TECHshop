@@ -1,3 +1,5 @@
+import type { Laptop } from "../types/Laptop";
+
 // Shared helpers for category pages, labels and links.
 
 const LAPTOP_CATEGORIES = ["gaming", "workstation", "creator"];
@@ -34,3 +36,34 @@ export function categoryHref(category: string): string {
   if (c === "accessories") return "/category/gaming-accessories";
   return `/category/${encodeURIComponent(c)}`;
 }
+
+export const sectionProductIds: Record<string, number[]> = {
+  "gaming-accessories": [822, 801, 821, 817, 702, 704, 808, 823, 824, 809],
+  consoles: [505, 502, 506, 503, 508, 504, 805, 806, 818, 819],
+  offers: [505, 508, 503, 504, 818, 817, 805, 821, 808, 702]
+};
+
+export const inSection = (key: string, product: Laptop) => sectionProductIds[key]?.includes(product.id) ?? false;
+
+export function accessoryTypeOf(product: Laptop): string | undefined {
+  const c = product.category.toLowerCase();
+  if (c === "accessories") return product.sub || undefined;
+  return c === "mics" ? "Streaming" : undefined;
+}
+
+const CONSOLE_PLATFORMS: Record<string, string> = { SONY: "PlayStation", MICROSOFT: "Xbox", NINTENDO: "Nintendo" };
+
+export function platformOf(product: Laptop): string | undefined {
+  if (product.platform) return product.platform;
+  if (product.category.toLowerCase() !== "consoles") return undefined;
+  return CONSOLE_PLATFORMS[product.brand.trim().split(/\s+/)[0].toUpperCase()];
+}
+
+export function consoleTypeOf(product: Laptop): string | undefined {
+  if (!platformOf(product)) return undefined;
+  return product.category.toLowerCase() === "consoles" ? "Consoles" : "Controllers";
+}
+
+export const searchTextOf = (product: Laptop) =>
+  [product.name, product.brand, product.processor, product.graphics, product.sub, platformOf(product), categoryLabel(product.category)]
+    .filter(Boolean).join(" ").toLowerCase();

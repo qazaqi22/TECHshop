@@ -1,10 +1,10 @@
 import "../styles/ProductDetails.css";
-import ProductImage from "../components/ProductImage";
 import { Link, useParams } from "react-router-dom";
 import { allProducts } from "../data/catalog";
 import { useStore } from "../context/StoreContext";
 import { categoryHref, categoryLabel, isNA, sectionLabel } from "../data/categories";
 import { discountPercent, oldPriceOf } from "../data/offers";
+import { photoOf } from "../data/productImages";
 
 export default function ProductDetails() {
   const { id } = useParams();
@@ -15,6 +15,7 @@ export default function ProductDetails() {
     return <main className="container empty-state"><p className="eyebrow">TECHZONE STORE</p><h2>Product not found</h2><p>The product you're looking for may have been removed.</p><Link className="button" to="/">Back to home</Link></main>;
   }
 
+  const photo = photoOf(laptop.id);
   const hardware: [string, string][] = [
     ["Processor", laptop.processor], ["Graphics card", laptop.graphics],
     ["Memory (RAM)", laptop.ram], ["Storage", laptop.storage],
@@ -41,26 +42,30 @@ export default function ProductDetails() {
 
     <section className="detail-layout">
       <div className="detail-visual">
-        <div className="detail-image"><ProductImage key={laptop.id} product={laptop} lazy={false} /></div>
-        <span className="detail-image-caption">TECHZONE • PRODUCT SHOWCASE</span>
+        <div className="detail-image"><img src={laptop.image} alt={laptop.name} /></div>
+        {photo ? (
+          <span className="detail-image-caption">PHOTO: {photo.author} / <a href={photo.source} target="_blank" rel="noreferrer">WIKIMEDIA COMMONS</a> / <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a></span>
+        ) : (
+          <span className="detail-image-caption">TECHZONE • PRODUCT SHOWCASE</span>
+        )}
       </div>
       <div className="detail-copy">
         <p className="eyebrow">{laptop.brand}</p>
         <span className="detail-category">{["Gaming", "Workstation", "Creator"].includes(laptop.category) ? laptop.category : categoryLabel(laptop.category)}</span>
         <h1>{laptop.name}</h1>
-        {!laptop.sourceUrl && <div className="detail-rating"><span>★</span> {laptop.rating.toFixed(1)} <span className="rating-out-of">/ 5.0</span></div>}
+        <div className="detail-rating"><span>★</span> {laptop.rating.toFixed(1)} <span className="rating-out-of">/ 5.0</span></div>
         <p className="detail-description">{laptop.description}</p>
         <div className="detail-highlight-grid">
           {highlights.map(([label, value]) => <div key={label}><span>{label.toUpperCase()}</span><strong>{value}</strong></div>)}
         </div>
         <div className="detail-purchase">
-          <div><span className="price-label">{oldPrice ? `SALE PRICE · SAVE ${percent}%` : laptop.sourceUrl ? "REFERENCE PRICE (USD)" : "OUR PRICE"}</span><div className="detail-price">${laptop.price.toLocaleString("en-US")}{oldPrice && <s className="detail-old-price">${oldPrice.toLocaleString("en-US")}</s>}</div>{!laptop.sourceUrl && <p className="stock-status"><i /> In stock</p>}</div>
+          <div><span className="price-label">{oldPrice ? `SALE PRICE · SAVE ${percent}%` : "OUR PRICE"}</span><div className="detail-price">${laptop.price.toLocaleString("en-US")}{oldPrice && <s className="detail-old-price">${oldPrice.toLocaleString("en-US")}</s>}</div><p className="stock-status"><i /> In stock</p></div>
           <div className="detail-actions">
             <button className="button" onClick={() => addToCart(laptop)}>Add to cart</button>
             <button className={`button button-outline ${saved ? "is-saved" : ""}`} onClick={() => toggleWishlist(laptop.id)}>{saved ? "♥ Saved to wishlist" : "♡ Add to wishlist"}</button>
           </div>
         </div>
-        {laptop.sourceUrl ? <p className="detail-note">US retail price checked Dec 12, 2026. <a href={laptop.sourceUrl} target="_blank" rel="noreferrer">View original listing &amp; photo ↗</a></p> : <p className="detail-note">Secure checkout · Product information shown above</p>}
+        <p className="detail-note">Secure checkout · Product information shown above</p>
       </div>
     </section>
 
@@ -72,7 +77,7 @@ export default function ProductDetails() {
     <section className="related-section">
       <div className="section-heading"><div><p className="eyebrow">KEEP EXPLORING</p><h2>YOU MAY ALSO LIKE</h2></div><Link to="/category/all">View all products ↗</Link></div>
       <div className="related-grid">{suggestions.map((item) => <article className="related-card" key={item.id}>
-        <Link to={`/product/${item.id}`} className="related-image"><ProductImage key={item.id} product={item} /></Link>
+        <Link to={`/product/${item.id}`} className="related-image"><img src={item.image} alt={item.name} /></Link>
         <div className="related-info"><p className="eyebrow">{item.brand}</p><Link to={`/product/${item.id}`} className="related-name">{item.name}</Link><div className="related-bottom"><strong>${item.price.toLocaleString("en-US")}{oldPriceOf(item.id, item.price) && <s className="related-old-price">${oldPriceOf(item.id, item.price)!.toLocaleString("en-US")}</s>}</strong><Link to={`/product/${item.id}`}>View details →</Link></div></div>
       </article>)}</div>
     </section>
