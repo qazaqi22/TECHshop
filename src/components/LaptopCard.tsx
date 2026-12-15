@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import type { Laptop } from "../types/Laptop";
 import { useStore } from "../context/StoreContext";
 import { isComputeCategory, isNA } from "../data/categories";
-import { discountPercent, oldPriceOf } from "../data/offers";
+import { discountPercent, oldPriceOf } from "../pages/Offers/offerPrices";
 
 export default function LaptopCard({ laptop }: { laptop: Laptop }) {
   const { addToCart, toggleWishlist, isWishlisted } = useStore();

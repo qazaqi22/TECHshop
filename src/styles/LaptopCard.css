@@ -29,3 +29,12 @@
 .product-image-wrap img.verified-product-photo,.detail-image img.verified-product-photo,.related-image img.verified-product-photo{object-fit:contain;padding:13px}
 .product-photo-unavailable{display:flex;height:100%;min-height:160px;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:12px;gap:6px;padding:14px}
 .product-photo-unavailable span{font-size:10px}.product-bottom .reference-price,.detail-note a{color:var(--cyan);font-size:10px;text-decoration:underline;text-underline-offset:3px}
+
+
+/* Microphone and headset photos: show the complete product clearly without cropping. */
+.product-image-wrap:has(.catalog-full-photo),
+.detail-image:has(.catalog-full-photo),
+.related-image:has(.catalog-full-photo){background:#f4f5f7}
+.product-image-wrap img.catalog-full-photo,
+.detail-image img.catalog-full-photo,
+.related-image img.catalog-full-photo{object-fit:contain;padding:14px}

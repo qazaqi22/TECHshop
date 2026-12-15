@@ -1,0 +1,9 @@
+import type { Laptop } from "../../types/Laptop";
+import { makeProduct } from "../../data/makeProduct";
+
+export const desktopProducts: Laptop[] = [
+  makeProduct(101,"desktops","ORIGIN PC","CHRONOS V3 GAMING DESKTOP",2499,"https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=1200&q=85","HIGH PERFORMANCE","Intel Core i7-14700K","NVIDIA RTX 4070 SUPER","32GB DDR5","2TB NVMe SSD","Compact tower · 4K ready","Liquid CPU cooling","12.5 kg","A compact gaming desktop built for smooth gameplay, streaming and demanding everyday work.","Excellent 1440p gaming"),
+  makeProduct(102,"desktops","NZXT","PLAYER: TWO PRIME",2899,"https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85","CREATOR EDITION","AMD Ryzen 7 7800X3D","NVIDIA RTX 4080 SUPER","32GB DDR5","2TB NVMe SSD","High-airflow mid tower","Kraken liquid cooling","13 kg","A powerful prebuilt system for gaming, content creation and multitasking.","High-end gaming performance"),
+  makeProduct(103,"desktops","CORSAIR","ONE i500 COMPACT PC",3199,"https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85","SMALL FORM FACTOR","Intel Core i9-14900K","NVIDIA RTX 4080","64GB DDR5","2TB NVMe SSD","Compact premium chassis","Liquid-cooled design","7.5 kg","A space-saving desktop combining workstation-class power with a refined compact design.","Designed for demanding creative apps"),
+  makeProduct(104,"desktops","HP OMEN","OMEN 45L GAMING DESKTOP",2199,"https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85","GAMING READY","Intel Core i7-14700F","NVIDIA RTX 4070 Ti","32GB DDR5","1TB NVMe SSD","45L tower · 4K output","Cryo Chamber cooling","18 kg","A versatile gaming tower with room for upgrades and a powerful graphics platform.","Smooth high-refresh gaming"),
+];

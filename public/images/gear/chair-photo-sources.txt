@@ -1,0 +1,36 @@
+Gaming chair product photo sources
+==================================
+All six images are stored locally as WebP files for this academic catalogue.
+Image assets are product photography from their respective publishers; no open
+license or commercial reuse permission has been verified. Check permissions
+before public or commercial redistribution.
+
+secretlab-titan-evo.webp
+Product: Secretlab TITAN Evo (Stealth)
+Source: https://www.popularmechanics.com/technology/gear/a32055360/best-gaming-chairs/
+Image: https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1684332892-secretlab-titan-evo-6464e136402bb.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop&resize=980%3A%2A
+
+razer-iskur-v2.webp
+Product: Razer Iskur V2 (Black/Green)
+Source: https://www.razer.com/sg-en/gaming-chairs/Razer-Iskur-V2/RZ38-04900100-R3U1
+Image: https://assets3.razerzone.com/s27A6qHCOK4JdmEFPnnDrCW_AqQ%3D/500x500/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh93%2Fhee%2F9719861248030%2Fiskur-v2-black-green-2-500x500.png
+
+corsair-t3-rush.webp
+Product: Corsair T3 RUSH (Gray/Charcoal)
+Source: https://www.corsair.com/es/es/p/gaming-chairs/cf-9010031-ww/t3-rush-gaming-chair-gray-charcoal-cf-9010031-ww
+Image: https://assets.corsair.com/image/upload/c_pad%2Cq_85%2Ch_1100%2Cw_1100%2Cf_auto/products/Gaming-Chairs/CF-9010031-WW/Gallery/CORSAIR_T3_RUSH_GREY_CHARCOAL_01.webp
+
+noblechairs-hero.webp
+Product: noblechairs HERO (Black PU)
+Source: https://greatecno.com/es/sillas/874296-noblechairs-hero-negro-pu-silla-de-juegos-negro-4d-apoyabrazos-de-espuma-fria-integrada-ajustable-lumbar-reposacabezas-con-memor-4251442501907.html
+Image: https://med.greatecno.com/1784662-large_default/noblechairs-hero-negro-pu-silla-de-juegos-negro-4d-apoyabrazos-de-espuma-fria-integrada-ajustable-lumbar-reposacabezas-con-memor.jpg
+
+andaseat-kaiser-3.webp
+Product: Anda Seat Kaiser 3 Series (Brown XL)
+Source: https://www.jbhifi.com.au/products/anda-seat-kaiser-3-series-premium-gaming-chair-brown-xl
+Image: https://s3.us-east-1.amazonaws.com/product-image-bucket-prod-us/595030-Product-0-I-637943434977649851.jpg
+
+dxracer-craft.webp
+Product: DXRacer Craft L (Black/Red)
+Source: https://webdanes.dk/shop/dxracer-craft-l-141132p.html
+Image: https://webdanes.dk/images/DX207-1.jpg

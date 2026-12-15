@@ -12,7 +12,11 @@ function ImageWithFallback({ product, lazy, sources }: { product: Laptop; lazy: 
   if (index >= sources.length) {
     return <span className="product-photo-unavailable">Photo unavailable<span>See the product source below</span></span>;
   }
-  return <img className={product.sourceUrl ? "verified-product-photo" : undefined}
+  const imageClasses = [
+    product.sourceUrl || product.category === "chairs" ? "verified-product-photo" : "",
+    ["mics", "audio"].includes(product.category) ? "catalog-full-photo" : ""
+  ].filter(Boolean).join(" ") || undefined;
+  return <img className={imageClasses}
     src={sources[index]} alt={`${product.brand} ${product.name}`} loading={lazy ? "lazy" : "eager"}
     referrerPolicy="no-referrer" onError={() => setIndex(i => i + 1)} />;
 }
