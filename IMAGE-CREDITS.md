@@ -31,24 +31,25 @@ Trademarks and product names belong to their owners. These photos do not imply e
 
 ## Stock photos from the original project
 
-The original project loaded these photos from images.unsplash.com at runtime. They are now stored locally as WebP, at the same size and crop. They are free Unsplash photos used under the [Unsplash License](https://unsplash.com/license). They are generic photos and do not show the exact product model.
+The original project loaded these photos from images.unsplash.com at runtime, including the Home and About page photos. They are now stored locally as WebP, at the same size and crop. They are free Unsplash photos used under the [Unsplash License](https://unsplash.com/license). They are generic photos and do not show the exact product model.
 
 | File in public/ | Unsplash photo | Used by |
 | --- | --- | --- |
-| `/images/stock/unsplash-1496181133206-80ce9b88a853.webp` | [photo-1496181133206-80ce9b88a853](https://images.unsplash.com/photo-1496181133206-80ce9b88a853) | 5 ASUS ZEPHYRUS ZEPHYRUS G16 OLED |
-| `/images/stock/unsplash-1505740420928-5e560c06d30e.webp` | [photo-1505740420928-5e560c06d30e](https://images.unsplash.com/photo-1505740420928-5e560c06d30e) | 401 SONY WH-1000XM5 WIRELESS |
+| `/images/stock/unsplash-1496181133206-80ce9b88a853.webp` | [photo-1496181133206-80ce9b88a853](https://images.unsplash.com/photo-1496181133206-80ce9b88a853) | 5 ASUS ZEPHYRUS ZEPHYRUS G16 OLED; Home page (Laptops) |
+| `/images/stock/unsplash-1505740420928-5e560c06d30e.webp` | [photo-1505740420928-5e560c06d30e](https://images.unsplash.com/photo-1505740420928-5e560c06d30e) | 401 SONY WH-1000XM5 WIRELESS; Home page (Audio) |
 | `/images/stock/unsplash-1517336714731-489689fd1ca8.webp` | [photo-1517336714731-489689fd1ca8](https://images.unsplash.com/photo-1517336714731-489689fd1ca8) | 4 MSI TITAN SERIES TITAN 18 HX |
-| `/images/stock/unsplash-1527443224154-c4a3942d3acf.webp` | [photo-1527443224154-c4a3942d3acf](https://images.unsplash.com/photo-1527443224154-c4a3942d3acf) | 201 SAMSUNG ODYSSEY OLED G8 34-INCH; 202 LG ULTRAGEAR 27GR95QE OLED GAMING; 204 DELL ALIENWARE AW2725DF |
+| `/images/stock/unsplash-1527443224154-c4a3942d3acf.webp` | [photo-1527443224154-c4a3942d3acf](https://images.unsplash.com/photo-1527443224154-c4a3942d3acf) | 201 SAMSUNG ODYSSEY OLED G8 34-INCH; 202 LG ULTRAGEAR 27GR95QE OLED GAMING; 204 DELL ALIENWARE AW2725DF; Home page (Monitors) |
 | `/images/stock/unsplash-1541807084-5c52b6b3adef.webp` | [photo-1541807084-5c52b6b3adef](https://images.unsplash.com/photo-1541807084-5c52b6b3adef) | 6 ACER PREDATOR PREDATOR HELIOS 16 |
+| `/images/stock/unsplash-1542751371-adc38448a05e.webp` | [photo-1542751371-adc38448a05e](https://images.unsplash.com/photo-1542751371-adc38448a05e) | Home page (Games) |
 | `/images/stock/unsplash-1546435770-a3e426bf472b.webp` | [photo-1546435770-a3e426bf472b](https://images.unsplash.com/photo-1546435770-a3e426bf472b) | 402 BOSE QUIETCOMFORT ULTRA |
-| `/images/stock/unsplash-1587202372775-e229f172b9d7.webp` | [photo-1587202372775-e229f172b9d7](https://images.unsplash.com/photo-1587202372775-e229f172b9d7) | 103 CORSAIR ONE i500 COMPACT PC |
+| `/images/stock/unsplash-1587202372775-e229f172b9d7.webp` | [photo-1587202372775-e229f172b9d7](https://images.unsplash.com/photo-1587202372775-e229f172b9d7) | 103 CORSAIR ONE i500 COMPACT PC; Home page (Desktops) |
 | `/images/stock/unsplash-1587829741301-dc798b83add3.webp` | [photo-1587829741301-dc798b83add3](https://images.unsplash.com/photo-1587829741301-dc798b83add3) | 301 KEYCHRON Q1 MAX WIRELESS; 303 RAZER BLACKWIDOW V4 PRO |
 | `/images/stock/unsplash-1587831990711-23ca6441447b.webp` | [photo-1587831990711-23ca6441447b](https://images.unsplash.com/photo-1587831990711-23ca6441447b) | 101 ORIGIN PC CHRONOS V3 GAMING DESKTOP |
 | `/images/stock/unsplash-1588872657578-7efd1f1555ed.webp` | [photo-1588872657578-7efd1f1555ed](https://images.unsplash.com/photo-1588872657578-7efd1f1555ed) | 3 LENOVO LEGION ELITE LEGION PRO 7I (GEN 9) |
 | `/images/stock/unsplash-1593359677879-a4bb92f829d1.webp` | [photo-1593359677879-a4bb92f829d1](https://images.unsplash.com/photo-1593359677879-a4bb92f829d1) | 203 ASUS ROG SWIFT PG32UCDM 4K OLED |
-| `/images/stock/unsplash-1593640408182-31c70c8268f5.webp` | [photo-1593640408182-31c70c8268f5](https://images.unsplash.com/photo-1593640408182-31c70c8268f5) | 102 NZXT PLAYER: TWO PRIME; 104 HP OMEN OMEN 45L GAMING DESKTOP |
+| `/images/stock/unsplash-1593640408182-31c70c8268f5.webp` | [photo-1593640408182-31c70c8268f5](https://images.unsplash.com/photo-1593640408182-31c70c8268f5) | 102 NZXT PLAYER: TWO PRIME; 104 HP OMEN OMEN 45L GAMING DESKTOP; About page |
 | `/images/stock/unsplash-1593642632823-8f785ba67e45.webp` | [photo-1593642632823-8f785ba67e45](https://images.unsplash.com/photo-1593642632823-8f785ba67e45) | 1 ASUS REPUBLIC OF GAMERS ROG STRIX SCAR 18 |
-| `/images/stock/unsplash-1595225476474-87563907a212.webp` | [photo-1595225476474-87563907a212](https://images.unsplash.com/photo-1595225476474-87563907a212) | 302 LOGITECH G G PRO X TKL LIGHTSPEED; 304 ASUS ROG AZOTH EXTREME |
+| `/images/stock/unsplash-1595225476474-87563907a212.webp` | [photo-1595225476474-87563907a212](https://images.unsplash.com/photo-1595225476474-87563907a212) | 302 LOGITECH G G PRO X TKL LIGHTSPEED; 304 ASUS ROG AZOTH EXTREME; Home page (Gaming Accessories) |
 | `/images/stock/unsplash-1599669454699-248893623440.webp` | [photo-1599669454699-248893623440](https://images.unsplash.com/photo-1599669454699-248893623440) | 403 HYPERX CLOUD III WIRELESS; 404 STEELSERIES ARCTIS NOVA PRO WIRELESS |
 | `/images/stock/unsplash-1603302576837-37561b2e2302.webp` | [photo-1603302576837-37561b2e2302](https://images.unsplash.com/photo-1603302576837-37561b2e2302) | 2 RAZER BLADE ENGINEERING RAZER BLADE 16 |
 | `/images/stock/unsplash-1606813907291-d86efa9b94db.webp` | [photo-1606813907291-d86efa9b94db](https://images.unsplash.com/photo-1606813907291-d86efa9b94db) | 501 SONY PLAYSTATION 5 SLIM |

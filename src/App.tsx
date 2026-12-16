@@ -1,4 +1,4 @@
-import { Navigate, Route, Routes } from "react-router-dom";
+import { Link, Navigate, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
 import Footer from "./components/Footer";
@@ -11,6 +11,7 @@ import Wishlist from "./pages/Wishlist";
 import Account from "./pages/Account";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Games from "./pages/Games";
 
 export default function App() {
   return <div className="app-shell">
@@ -33,7 +34,8 @@ export default function App() {
       <Route path="/account" element={<Account />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact />} />
-      <Route path="*" element={<main className="container empty-state"><h1>404 - Page not found</h1><a href="/">Go home</a></main>} />
+      <Route path="/games" element={<Games />} />
+      <Route path="*" element={<main className="container empty-state"><h1>404 - Page not found</h1><Link to="/">Go home</Link></main>} />
     </Routes>
     <Footer />
   </div>;

@@ -20,4 +20,5 @@ export interface Laptop {
   sub?: string;                      // sub-type used for filter tabs, e.g. "Mice"
   highlights?: [string, string][];   // custom label/value specs shown on the card and product page
   platform?: string;
+  sourceUrl?: string;
 }

@@ -178,7 +178,7 @@ const products: Laptop[] = [
     "category": "monitors",
     "price": 1399,
     "rating": 0,
-    "image": "https://press.asus.com/assets/w_1920%2Ch_1920/30dd7354-09de-43da-95c5-480cf625ea36/ROG%20Swift%20OLED%20PG32UCWM%20_F.png",
+    "image": "https://press.asus.com/assets/w_1000%2Ch_1000/30dd7354-09de-43da-95c5-480cf625ea36/ROG%20Swift%20OLED%20PG32UCWM%20_F.png",
     "badge": "OLED",
     "processor": "N/A",
     "graphics": "N/A",

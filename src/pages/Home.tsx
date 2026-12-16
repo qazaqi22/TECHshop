@@ -1,6 +1,7 @@
 
 import "../styles/Home.css";
 import { Link } from "react-router-dom";
+import { assetUrl } from "../data/assets";
 
 const categories = [
   {
@@ -9,7 +10,7 @@ const categories = [
     description: "Powerful gaming desktops built for extreme performance.",
     models: "DESKTOP SYSTEMS",
     image:
-      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=900",
+      assetUrl("/images/stock/unsplash-1587202372775-e229f172b9d7.webp"),
     link: "/category/desktops",
   },
   {
@@ -18,7 +19,7 @@ const categories = [
     description: "Powerful laptops for gaming, work and creativity.",
     models: "GAMING LAPTOPS",
     image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900",
+      assetUrl("/images/stock/unsplash-1496181133206-80ce9b88a853.webp"),
     link: "/category/laptops",
   },
   {
@@ -27,7 +28,7 @@ const categories = [
     description: "Discover games and explore new gaming experiences.",
     models: "EXPLORE GAMES",
     image:
-      "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
+      assetUrl("/images/stock/unsplash-1542751371-adc38448a05e.webp"),
     link: "/games",
   },
   {
@@ -36,7 +37,7 @@ const categories = [
     description: "Immersive displays with incredible refresh rates.",
     models: "GAMING DISPLAYS",
     image:
-      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=900",
+      assetUrl("/images/stock/unsplash-1527443224154-c4a3942d3acf.webp"),
     link: "/category/monitors",
   },
   {
@@ -45,7 +46,7 @@ const categories = [
     description: "Premium headsets and audio for competitive gaming.",
     models: "AUDIO GEAR",
     image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900",
+      assetUrl("/images/stock/unsplash-1505740420928-5e560c06d30e.webp"),
     link: "/category/audio",
   },
   {
@@ -54,8 +55,8 @@ const categories = [
     description: "Keyboards, mice and accessories for every gamer.",
     models: "GAMING GEAR",
     image:
-      "https://images.unsplash.com/photo-1595225476474-87563907a212?w=900",
-    link: "/category/accessories",
+      assetUrl("/images/stock/unsplash-1595225476474-87563907a212.webp"),
+    link: "/category/gaming-accessories",
   },
 ];
 

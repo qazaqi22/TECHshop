@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { allProducts } from "../data/catalog";
 import { getCompanies } from "../data/brands";
 import { categoryLabel } from "../data/categories";
+import { assetUrl } from "../data/assets";
 
 export default function About() {
   const brands = getCompanies(allProducts).length;
@@ -17,7 +18,7 @@ export default function About() {
         <div className="about-actions"><Link className="button" to="/category/all">Explore the catalogue →</Link><Link className="button button-outline" to="/brands">Browse brands</Link></div>
       </div>
       <div className="about-hero-photo">
-        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85" alt="Desktop computer and monitor setup" />
+        <img src={assetUrl("/images/stock/unsplash-1593640408182-31c70c8268f5.webp")} alt="Desktop computer and monitor setup" />
         <div><p className="eyebrow">THE TECHZONE IDEA</p><strong>Build a setup that works for you.</strong></div>
       </div>
     </section>

@@ -53,7 +53,7 @@ export default function ProductDetails() {
         <p className="eyebrow">{laptop.brand}</p>
         <span className="detail-category">{["Gaming", "Workstation", "Creator"].includes(laptop.category) ? laptop.category : categoryLabel(laptop.category)}</span>
         <h1>{laptop.name}</h1>
-        <div className="detail-rating"><span>★</span> {laptop.rating.toFixed(1)} <span className="rating-out-of">/ 5.0</span></div>
+        {!laptop.sourceUrl && <div className="detail-rating"><span>★</span> {laptop.rating.toFixed(1)} <span className="rating-out-of">/ 5.0</span></div>}
         <p className="detail-description">{laptop.description}</p>
         <div className="detail-highlight-grid">
           {highlights.map(([label, value]) => <div key={label}><span>{label.toUpperCase()}</span><strong>{value}</strong></div>)}
@@ -71,7 +71,7 @@ export default function ProductDetails() {
 
     <section className="specification-section">
       <div className="section-heading"><div><p className="eyebrow">TECHNICAL DATA</p><h2>FULL SPECIFICATIONS</h2></div><span>{laptop.name}</span></div>
-      <div className="spec-table">{specs.map(([label, value]) => <div className="spec-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}</div>
+      <div className="spec-table">{specs.map(([label, value], index) => <div className="spec-row" key={`${label}-${index}`}><strong>{label}</strong><span>{value}</span></div>)}</div>
     </section>
 
     <section className="related-section">

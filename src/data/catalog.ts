@@ -1,7 +1,10 @@
 import type { Laptop } from "../types/Laptop";
 import { laptops } from "./laptops";
 import { gearProducts } from "./gear";
+import { monitorProducts } from "./monitorProducts";
+import { updateVerifiedGear } from "./verifiedGear";
 import { photoOf } from "./productImages";
+import { assetUrl } from "./assets";
 
 // Additional store inventory. The same reusable product model powers every category.
 const makeProduct = (
@@ -37,9 +40,9 @@ export const otherProducts: Laptop[] = [
   makeProduct(404,"audio","STEELSERIES","ARCTIS NOVA PRO WIRELESS",349,"/images/stock/unsplash-1599669454699-248893623440.webp","MULTI-SYSTEM AUDIO","N/A","N/A","N/A","N/A","Wireless · Multi-system support","Active noise cancellation","338 g","A versatile gaming audio system with swappable batteries and multi-device connectivity.","Hot-swap battery system"),
   // Consoles
   makeProduct(501,"consoles","SONY","PLAYSTATION 5 SLIM",499,"/images/stock/unsplash-1606813907291-d86efa9b94db.webp","CONSOLE FAVORITE","Custom AMD Zen 2","AMD RDNA 2","16GB GDDR6","1TB SSD","4K · Up to 120fps","Custom cooling","3.2 kg","A slim current-generation console for immersive gaming and entertainment.","Fast SSD loading"),
-  makeProduct(502,"consoles","MICROSOFT","XBOX SERIES X 1TB",499,"/images/stock/unsplash-1621259182978-fbf93132d53d.webp","4K GAMING","Custom AMD Zen 2","AMD RDNA 2","16GB GDDR6","1TB SSD","4K · Up to 120fps","Vapor chamber cooling","4.4 kg","A powerful console designed for high-resolution gaming and a broad game library.","Quick Resume support"),
-  makeProduct(503,"consoles","NINTENDO","SWITCH OLED MODEL",349,"/images/stock/unsplash-1578303512597-81e6cc155b3e.webp","PLAY ANYWHERE","NVIDIA Custom Tegra","Integrated NVIDIA GPU","4GB","64GB internal","7-inch OLED · Handheld","Portable cooling","420 g","A versatile hybrid console with a vivid OLED screen for home or portable play.","Handheld and TV modes"),
-  makeProduct(504,"consoles","MICROSOFT","XBOX SERIES S 1TB",349,"/images/stock/unsplash-1621259182978-fbf93132d53d.webp","COMPACT CONSOLE","Custom AMD Zen 2","AMD RDNA 2","10GB GDDR6","1TB SSD","1440p · Up to 120fps","Compact thermal design","1.9 kg","A compact digital console offering quick loading and smooth next-generation gaming.","Quick Resume support"),
+  makeProduct(502,"consoles","MICROSOFT","XBOX SERIES X 1TB",499,"/images/consoles/xbox-series-x-1tb.webp","4K GAMING","Custom AMD Zen 2","AMD RDNA 2","16GB GDDR6","1TB SSD","4K · Up to 120fps","Vapor chamber cooling","4.4 kg","A powerful console designed for high-resolution gaming and a broad game library.","Quick Resume support"),
+  makeProduct(503,"consoles","NINTENDO","SWITCH OLED MODEL",349,"/images/consoles/nintendo-switch-oled-model.webp","PLAY ANYWHERE","NVIDIA Custom Tegra","Integrated NVIDIA GPU","4GB","64GB internal","7-inch OLED · Handheld","Portable cooling","420 g","A versatile hybrid console with a vivid OLED screen for home or portable play.","Handheld and TV modes"),
+  makeProduct(504,"consoles","MICROSOFT","XBOX SERIES S 1TB",349,"/images/consoles/xbox-series-s-1tb.webp","COMPACT CONSOLE","Custom AMD Zen 2","AMD RDNA 2","10GB GDDR6","1TB SSD","1440p · Up to 120fps","Compact thermal design","1.9 kg","A compact digital console offering quick loading and smooth next-generation gaming.","Quick Resume support"),
   makeProduct(505,"consoles","SONY","PLAYSTATION 5 PRO",749,"/images/consoles/playstation-5-pro.webp","ENHANCED 4K","Custom AMD Zen 2","Upgraded AMD RDNA GPU","16GB GDDR6 + 2GB DDR5","2TB SSD","4K · Up to 120fps · 8K output","Custom cooling","3.1 kg","The most powerful PlayStation console, with upgraded graphics, advanced ray tracing and AI-driven upscaling for sharper 4K play.","AI-driven upscaling"),
   makeProduct(506,"consoles","NINTENDO","NINTENDO SWITCH 2",449,"/images/consoles/nintendo-switch-2.webp","NEW GENERATION","Custom NVIDIA processor","Custom NVIDIA GPU","12GB","256GB internal","7.9-inch 1080p · Up to 4K docked","Active cooling","534 g","A hybrid console with a larger 1080p screen, magnetic Joy-Con 2 controllers and 4K output when docked.","Handheld, tabletop and TV modes"),
   makeProduct(508,"consoles","MICROSOFT","XBOX SERIES X DIGITAL EDITION",449,"/images/consoles/xbox-series-x-digital-edition.webp","ALL-DIGITAL","Custom AMD Zen 2","AMD RDNA 2","16GB GDDR6","1TB SSD","4K · Up to 120fps","Vapor chamber cooling","4.4 kg","The power of Xbox Series X in an all-digital white design without a disc drive.","Quick Resume support")
@@ -47,7 +50,7 @@ export const otherProducts: Laptop[] = [
 
 const withPhoto = (product: Laptop): Laptop => {
   const photo = photoOf(product.id);
-  return photo ? { ...product, image: photo.image } : product;
+  return { ...product, image: assetUrl(photo ? photo.image : product.image) };
 };
 
-export const allProducts: Laptop[] = [...laptops, ...otherProducts, ...gearProducts].map(withPhoto);
+export const allProducts: Laptop[] = [...laptops, ...otherProducts, ...monitorProducts, ...gearProducts.map(updateVerifiedGear)].map(withPhoto);
