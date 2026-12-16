@@ -53,3 +53,16 @@ The original project loaded these photos from images.unsplash.com at runtime, in
 | `/images/stock/unsplash-1599669454699-248893623440.webp` | [photo-1599669454699-248893623440](https://images.unsplash.com/photo-1599669454699-248893623440) | 403 HYPERX CLOUD III WIRELESS; 404 STEELSERIES ARCTIS NOVA PRO WIRELESS |
 | `/images/stock/unsplash-1603302576837-37561b2e2302.webp` | [photo-1603302576837-37561b2e2302](https://images.unsplash.com/photo-1603302576837-37561b2e2302) | 2 RAZER BLADE ENGINEERING RAZER BLADE 16 |
 | `/images/stock/unsplash-1606813907291-d86efa9b94db.webp` | [photo-1606813907291-d86efa9b94db](https://images.unsplash.com/photo-1606813907291-d86efa9b94db) | 501 SONY PLAYSTATION 5 SLIM |
+
+## Gaming chair product photographs
+
+Six product photos have been downloaded and saved locally as WebP, centered on a 1600x900 canvas to fit the existing product cards without modifying CSS. These are product photographs from the listed retailer or manufacturer sources, not Wikimedia Commons photos. No redistribution license has been verified; obtain the necessary permission before public or commercial reuse.
+
+| ID | Product | Local file | Photo source |
+| --- | --- | --- | --- |
+| 601 | Secretlab TITAN Evo (black) | `/images/gear/secretlab-titan-evo.webp` | [Amazon image](https://m.media-amazon.com/images/I/41UZRUxHa4L.jpg) |
+| 602 | Razer Iskur V2 (black) | `/images/gear/razer-iskur-v2.webp` | [LOi Chile](https://loichile.cl/oferta/silla-gamer-razer-iskur-v2-negro) |
+| 603 | Corsair T3 Rush (gray/charcoal) | `/images/gear/corsair-t3-rush.webp` | [Corsair](https://www.corsair.com/es/es/p/gaming-chairs/cf-9010031-ww/t3-rush-gaming-chair-gray-charcoal-cf-9010031-ww) |
+| 604 | noblechairs HERO (black) | `/images/gear/noblechairs-hero.webp` | [noblechairs Japan](https://noblechairs.jp/products/hero-black-edition) |
+| 605 | AndaSeat Kaiser 3 (blaze orange) | `/images/gear/andaseat-kaiser-3.webp` | [AndaSeat](https://www.andaseat.com/collections/kaiser-3-series-1) |
+| 606 | DXRacer Craft L (black) | `/images/gear/dxracer-craft.webp` | [DXRacer Europe](https://www.dxracer-europe.com/en/dxracer-craft/craft-c23-n) |
